@@ -1,0 +1,21 @@
+flowchart TD
+    classDef startend fill:#FFD93D,stroke:#333,stroke-width:2px,color:#1a1220;
+    classDef cond fill:#FF6B6B,stroke:#333,stroke-width:2px,color:#ffffff;
+    classDef effect fill:#6EC6E8,stroke:#333,stroke-width:2px,color:#1a1220;
+    classDef action fill:#7ED957,stroke:#333,stroke-width:2px,color:#1a1220;
+
+    start(("開始")):::startend --> c2{"②:自身のバイタリティが①の<br/>アピール対象のバイタリティ以上か<br/>(①の各アピール前)"}:::cond
+    c2 -->|"Yes"| e2["①の各アピール中のみ自身の<br/>リフレクト耐性を+25%し、①の<br/>アピールに自身の残りHPの25%を<br/>固定値として上乗せする"]:::effect
+    c2 -->|"No"| a1["①実行:ライバル2名に2回、<br/>900%のアピールを行う(2回目以降の<br/>アピールは対象を選び直す)"]:::action
+    e2 --> a1
+    a1 --> lc1{"①のアピール<br/>ライバル2名すべて完了?"}:::cond
+    lc1 -->|"Yes"| lc1n{"①のアピール<br/>2回すべて完了?"}:::cond
+    lc1 -->|"No、次の対象へ"| c2
+    lc1n -->|"Yes"| c4{"④:③の効果対象が「反響」状態か<br/>(③の各効果前)"}:::cond
+    lc1n -->|"No、次の回へ"| c2
+    c4 -->|"Yes"| e4["③による「反響」状態を「残響」<br/>状態に変更する"]:::effect
+    c4 -->|"No"| e3["③:自身と自身以外のHP上限が<br/>最も高い味方1名のHPを①で行った<br/>合計アピールの40%分回復し、<br/>3ターンの間「威圧」と「反響」<br/>状態にする"]:::effect
+    e4 --> e3
+    e3 --> lc3{"③の効果<br/>対象2名すべて完了?"}:::cond
+    lc3 -->|"Yes"| finish(("終了")):::startend
+    lc3 -->|"No、次の対象へ"| c4
