@@ -77,6 +77,8 @@
       }
     </script>
     <script>
+      // JS が動く印(生成時に一覧へ書き込むリンクを、描画前から隠すため。css の .js .static-index)
+      document.documentElement.classList.add("js");
       // 描画前に保存済みテーマを当てて、読み込み時のちらつきを防ぐ
       try {
         if (localStorage.getItem("nogifra-theme") === "light") {
@@ -90,7 +92,7 @@
       href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=20261125" />
+    <link rel="stylesheet" href="css/styles.css?v=20261206" />
   </head>
 
   <body>
@@ -105,6 +107,7 @@
       <div class="eyebrow">Nogifra Skill Flowcharts</div>
       <h1>乃木フラスキル<br />フローチャート</h1>
       <p>キャラクターを選ぶと、スキル説明とフローチャートを確認できます。</p>
+      <p class="header-link"><a href="coords.html">オリジナルコーデ一覧 →</a></p>
     </header>
 
     <div class="toolbar">
@@ -441,6 +444,12 @@
       </button>
     </div>
 
+    <!-- 卒業済みメンバーは一覧の初期表示に出ないので、ここからカードのページに辿れるようにする -->
+    <details class="grad-links" id="gradLinks" hidden>
+      <summary></summary>
+      <div class="grad-links-body"></div>
+    </details>
+
     <footer>
       個人制作・非公式のファン向けアーカイブです。<br />
       各フローチャートはAIによる画像読み取り・生成のため、誤りが含まれる可能性があります。気になる場合は原文と併せてご確認ください。<br />
@@ -464,7 +473,7 @@
     </button>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
-    <script src="js/common.js?v=20261125"></script>
+    <script src="js/common.js?v=20261125c"></script>
     <script src="js/index.js?v=20261128"></script>
   </body>
 </html>

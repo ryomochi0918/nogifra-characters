@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>オリジナルコーデ一覧 | 乃木フラ スキルフローチャート図鑑</title>
+    <meta
+      name="description"
+      content="乃木フラのオリジナルコーデ(LR・ロマンスシリーズ)の専用ステータスを一覧にしました。メンバー・タイプ・項目(命中値・会心値・リフレクトなど)で絞り込めて、そのコーデが付くカードの図鑑ページへ移動できます。"
+    />
+    <link rel="canonical" href="https://ryomochi0918.github.io/nogifra-characters/coords.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="乃木フラ オリジナルコーデ一覧" />
+    <meta
+      property="og:description"
+      content="乃木フラのオリジナルコーデ(LR・ロマンスシリーズ)の専用ステータスを一覧にしました。メンバー・タイプ・項目で絞り込めます。"
+    />
+    <meta property="og:url" content="https://ryomochi0918.github.io/nogifra-characters/coords.html" />
+    <meta
+      property="og:image"
+      content="https://ryomochi0918.github.io/nogifra-characters/assets/ogp.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="乃木フラ スキルフローチャート" />
+    <meta property="og:locale" content="ja_JP" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="乃木フラ オリジナルコーデ一覧" />
+    <meta
+      name="twitter:description"
+      content="乃木フラのオリジナルコーデ(LR・ロマンスシリーズ)の専用ステータスを一覧にしました。メンバー・タイプ・項目で絞り込めます。"
+    />
+    <meta
+      name="twitter:image"
+      content="https://ryomochi0918.github.io/nogifra-characters/assets/ogp.png"
+    />
+    <script>
+      // Google アナリティクス。ローカルでの確認が計測に混ざらないよう、公開URLで開いたときだけ読み込む
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      // 運営者の端末は ?notrack=1 を1回開くとこの端末では計測しない(?notrack=0 で元に戻す)
+      let gaOptOut = false;
+      try {
+        const params = new URLSearchParams(location.search);
+        const notrack = params.get("notrack");
+        if (notrack === "1") localStorage.setItem("nogifra-notrack", "1");
+        if (notrack === "0") localStorage.removeItem("nogifra-notrack");
+        if (notrack !== null) {
+          params.delete("notrack");
+          const query = params.toString();
+          history.replaceState(history.state, "", location.pathname + (query ? "?" + query : "") + location.hash);
+          alert(notrack === "1" ? "この端末ではアクセス解析を止めました。" : "この端末でのアクセス解析を元に戻しました。");
+        }
+        gaOptOut = localStorage.getItem("nogifra-notrack") === "1";
+      } catch (e) {}
+      // ほかのサイト(ティアなど)に iframe で埋め込まれたときは計測しない(埋め込み側で数える)
+      let gaEmbedded = false;
+      try {
+        gaEmbedded = window.self !== window.top;
+      } catch (e) {
+        gaEmbedded = true;
+      }
+      if (location.hostname === "ryomochi0918.github.io" && !gaOptOut && !gaEmbedded) {
+        const gaScript = document.createElement("script");
+        gaScript.async = true;
+        gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-F8JG65PHR5";
+        document.head.appendChild(gaScript);
+        gtag("js", new Date());
+        gtag("config", "G-F8JG65PHR5");
+      }
+    </script>
+    <script>
+      // 描画前に保存済みテーマを当てて、読み込み時のちらつきを防ぐ
+      try {
+        if (localStorage.getItem("nogifra-theme") === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (e) {}
+    </script>
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=20261206" />
+    <link rel="stylesheet" href="css/coords.css?v=20261113" />
+  </head>
+
+  <body>
+    <header>
+      <img src="assets/logo.svg" alt="" class="site-logo" width="56" height="56" />
+      <div class="eyebrow">Nogifra Original Coordinates</div>
+      <h1>オリジナルコーデ一覧</h1>
+      <p>ロマンスシリーズ(Rank150)のオリジナルコーデの専用ステータスを一覧にしています。</p>
+      <p class="coord-back"><a href="./">← スキルフローチャート図鑑へ</a></p>
+    </header>
+
+    <section class="coord-note" aria-label="専用ステータスについて">
+      <p>
+        専用ステータスはメンバーとタイプごとに共通で、同じコーデが付くカードは複数あります。11thバスラ・真夏の全国ツアー2024・13thバスラのカードは、それぞれ別のコーデです。
+      </p>
+    </section>
+
+    <div class="toolbar coord-toolbar">
+      <div class="search-bar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="メンバー名・コーデ名・衣装名で検索"
+          autocomplete="off"
+          aria-label="メンバー名・コーデ名・衣装名で検索"
+        />
+      </div>
+
+      <div class="filter-bar">
+        <select id="memberFilter" class="filter-select" aria-label="メンバーで絞り込み">
+          <option value="">メンバー: すべて</option>
+        </select>
+        <div class="attr-filter" id="typeFilter">
+          <button type="button" class="tab-btn attr-btn" data-attr="努力">努力</button>
+          <button type="button" class="tab-btn attr-btn" data-attr="感謝">感謝</button>
+          <button type="button" class="tab-btn attr-btn" data-attr="笑顔">笑顔</button>
+        </div>
+        <button type="button" class="tab-btn" id="resetFilter">条件をクリア</button>
+      </div>
+
+      <div class="coord-stat-filter">
+        <div class="coord-stat-filter-head">
+          専用ステータスの項目で絞り込み<span class="coord-stat-filter-hint">(選んだ項目をすべて持つコーデ)</span>
+        </div>
+        <div class="coord-chips" id="statChips"></div>
+      </div>
+    </div>
+
+    <main class="coord-list" id="coordList" aria-live="polite">
+      <!-- コーデはJSでdata/coords.jsonから生成 -->
+    </main>
+
+    <details class="coord-uncollected" id="uncollected" hidden>
+      <summary id="uncollectedSummary"></summary>
+      <p>
+        次のカードは、コーデのデータをまだ載せられていません(未収集)。
+      </p>
+      <ul id="uncollectedList"></ul>
+    </details>
+
+    <footer>
+      個人制作・非公式のファン向けアーカイブです。<br />
+      データはAIによる画像読み取りのため、誤りが含まれる可能性があります。気になる場合はゲーム内の表示と併せてご確認ください。<br />
+      ご要望・ご意見は<a href="https://x.com/nao_ryomochi" target="_blank" rel="noopener">X(@nao_ryomochi)</a>までお気軽にどうぞ。
+      <a href="privacy.html" class="footer-policy">プライバシーポリシー</a>
+    </footer>
+
+    <p class="result-badge" id="resultCount"></p>
+
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="ライトモード切り替え">
+      <span class="track">
+        <span class="icon icon-sun">☀️</span>
+        <span class="icon icon-moon">🌙</span>
+        <span class="thumb"></span>
+      </span>
+    </button>
+
+    <script src="js/coords.js?v=20261113"></script>
+  </body>
+</html>

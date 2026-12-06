@@ -248,6 +248,42 @@
         openViewerFromList(c, "related");
       });
 
+      // 一覧の下の、卒業済みメンバーのカードへのリンク
+      const gradLinks = document.getElementById("gradLinks");
+      function renderGradLinks() {
+        const byName = new Map();
+        allCharacters
+          .filter((c) => c._graduated && characterPath(c))
+          .forEach((c) => byName.set(c.name, [...(byName.get(c.name) || []), c]));
+        const reading = (c) => c.nameReading || c.name;
+        const costume = (c) => c.costumeReading || c.costume || c.title || "";
+        const members = [...byName.values()].sort((a, b) => reading(a[0]).localeCompare(reading(b[0]), "ja"));
+        const count = members.reduce((n, list) => n + list.length, 0);
+        gradLinks.hidden = count === 0;
+        gradLinks.querySelector("summary").textContent = `卒業済みメンバーのカード(${count}枚)`;
+        gradLinks.querySelector(".grad-links-body").innerHTML = members
+          .map(
+            (list) =>
+              `<h3>${escapeHtml(list[0].name)}</h3><ul>${list
+                .sort((a, b) => costume(a).localeCompare(costume(b), "ja"))
+                .map(
+                  (c) =>
+                    `<li><a href="${escapeHtml(characterPath(c))}">${escapeHtml(c.costume || c.title || "")}</a></li>`,
+                )
+                .join("")}</ul>`,
+          )
+          .join("");
+      }
+      gradLinks.addEventListener("click", (e) => {
+        const link = e.target.closest("a");
+        if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        const c = allCharacters.find((x) => characterPath(x) === link.getAttribute("href"));
+        if (!c) return;
+        e.preventDefault();
+        if (compareMode) toggleCompareSelection(c._key);
+        else openViewerFromList(c, "graduated");
+      });
+
       // 詳細画面から、このキャラを選んだ状態で比較モードに入る
       document.getElementById("viewerCompare").addEventListener("click", () => {
         if (!viewerChara) return;
@@ -1477,10 +1513,15 @@
           const statusPromise = fetch("data/status_effects.json")
             .then((r) => (r.ok ? r.json() : null))
             .catch(() => null);
-          const [charRes, readingRes, statusData] = await Promise.all([
+          // 効果が似ているキャラ。読めなければ出さないだけ
+          const similarPromise = fetch("data/similar.json")
+            .then((r) => (r.ok ? r.json() : null))
+            .catch(() => null);
+          const [charRes, readingRes, statusData, similarData] = await Promise.all([
             fetch("data/characters.json"),
             fetch("data/nogizaka46_members_reading.json"),
             statusPromise,
+            similarPromise,
           ]);
           statusEffects = (statusData && statusData.effects) || [];
           if (!charRes.ok) throw new Error("HTTP " + charRes.status);
@@ -1507,7 +1548,8 @@
           }));
 
           buildAdvancedTags(allCharacters);
-          findRelated = relatedFinder(allCharacters);
+          findRelated = relatedFinder(allCharacters, similarData);
+          renderGradLinks();
           loadFavorites();
           syncFavorites();
           populateMemberFilter(allCharacters);

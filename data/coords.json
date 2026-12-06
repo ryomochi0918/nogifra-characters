@@ -1,0 +1,6167 @@
+{
+ "common": {
+  "label": "アピール力",
+  "value": "+18%"
+ },
+ "members": [
+  {
+   "name": "愛宕心響",
+   "reading": "あたごここね"
+  },
+  {
+   "name": "五百城茉央",
+   "reading": "いおきまお"
+  },
+  {
+   "name": "池田瑛紗",
+   "reading": "いけだてれさ"
+  },
+  {
+   "name": "一ノ瀬美空",
+   "reading": "いちのせみく"
+  },
+  {
+   "name": "伊藤理々杏",
+   "reading": "いとうりりあ"
+  },
+  {
+   "name": "井上和",
+   "reading": "いのうえなぎ"
+  },
+  {
+   "name": "岩本蓮加",
+   "reading": "いわもとれんか"
+  },
+  {
+   "name": "梅澤美波",
+   "reading": "うめざわみなみ"
+  },
+  {
+   "name": "遠藤さくら",
+   "reading": "えんどうさくら"
+  },
+  {
+   "name": "大越ひなの",
+   "reading": "おおこしひなの"
+  },
+  {
+   "name": "岡本姫奈",
+   "reading": "おかもとひな"
+  },
+  {
+   "name": "小川彩",
+   "reading": "おがわあや"
+  },
+  {
+   "name": "奥田いろは",
+   "reading": "おくだいろは"
+  },
+  {
+   "name": "小津玲奈",
+   "reading": "おづれいな"
+  },
+  {
+   "name": "海邉朱莉",
+   "reading": "かいべあかり"
+  },
+  {
+   "name": "賀喜遥香",
+   "reading": "かきはるか"
+  },
+  {
+   "name": "金川紗耶",
+   "reading": "かながわさや"
+  },
+  {
+   "name": "川﨑桜",
+   "reading": "かわさきさくら"
+  },
+  {
+   "name": "川端晃菜",
+   "reading": "かわばたひな"
+  },
+  {
+   "name": "久保史緒里",
+   "reading": "くぼしおり"
+  },
+  {
+   "name": "黒見明香",
+   "reading": "くろみはるか"
+  },
+  {
+   "name": "佐藤璃果",
+   "reading": "さとうりか"
+  },
+  {
+   "name": "柴田柚菜",
+   "reading": "しばたゆな"
+  },
+  {
+   "name": "菅原咲月",
+   "reading": "すがわらさつき"
+  },
+  {
+   "name": "鈴木佑捺",
+   "reading": "すずきゆうな"
+  },
+  {
+   "name": "瀬戸口心月",
+   "reading": "せとぐちみつき"
+  },
+  {
+   "name": "田村真佑",
+   "reading": "たむらまゆ"
+  },
+  {
+   "name": "筒井あやめ",
+   "reading": "つついあやめ"
+  },
+  {
+   "name": "冨里奈央",
+   "reading": "とみさとなお"
+  },
+  {
+   "name": "中西アルノ",
+   "reading": "なかにしあるの"
+  },
+  {
+   "name": "長嶋凛桜",
+   "reading": "ながしまりお"
+  },
+  {
+   "name": "林瑠奈",
+   "reading": "はやしるな"
+  },
+  {
+   "name": "増田三莉音",
+   "reading": "ますだみりね"
+  },
+  {
+   "name": "松尾美佑",
+   "reading": "まつおみゆ"
+  },
+  {
+   "name": "森平麗心",
+   "reading": "もりひらうるみ"
+  },
+  {
+   "name": "矢久保美緒",
+   "reading": "やくぼみお"
+  },
+  {
+   "name": "矢田萌華",
+   "reading": "やだもえか"
+  },
+  {
+   "name": "弓木奈於",
+   "reading": "ゆみきなお"
+  },
+  {
+   "name": "吉田綾乃クリスティー",
+   "reading": "よしだあやのくりすてぃー"
+  }
+ ],
+ "types": [
+  "努力",
+  "感謝",
+  "笑顔"
+ ],
+ "statKinds": [
+  {
+   "k": "VIT",
+   "label": "バイタリティ(VIT)",
+   "count": 77
+  },
+  {
+   "k": "THK",
+   "label": "サンクス(THK)",
+   "count": 36
+  },
+  {
+   "k": "命中値",
+   "label": "命中値",
+   "count": 36
+  },
+  {
+   "k": "EFO",
+   "label": "エフォート(EFO)",
+   "count": 35
+  },
+  {
+   "k": "SML",
+   "label": "スマイル(SML)",
+   "count": 35
+  },
+  {
+   "k": "会心値",
+   "label": "会心値",
+   "count": 25
+  },
+  {
+   "k": "ディフェンス",
+   "label": "ディフェンス",
+   "count": 19
+  },
+  {
+   "k": "演技力",
+   "label": "演技力",
+   "count": 14
+  },
+  {
+   "k": "HP吸収",
+   "label": "HP吸収",
+   "count": 13
+  },
+  {
+   "k": "会心回避",
+   "label": "会心回避",
+   "count": 13
+  },
+  {
+   "k": "歌唱力",
+   "label": "歌唱力",
+   "count": 13
+  },
+  {
+   "k": "表現力",
+   "label": "表現力",
+   "count": 12
+  },
+  {
+   "k": "回避値",
+   "label": "回避値",
+   "count": 8
+  },
+  {
+   "k": "会心アピール",
+   "label": "会心アピール",
+   "count": 7
+  },
+  {
+   "k": "リフレクト",
+   "label": "リフレクト",
+   "count": 6
+  },
+  {
+   "k": "HP上限",
+   "label": "HP上限",
+   "count": 4
+  },
+  {
+   "k": "自動HP回復",
+   "label": "自動HP回復",
+   "count": 1
+  }
+ ],
+ "coords": [
+  {
+   "member": "愛宕心響",
+   "type": "努力",
+   "name": "活け花",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+10%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "愛宕心響",
+     "costume": "タイムリミット片想い",
+     "attribute": "努力",
+     "path": "c/atago_kokone/timelimitkataomoi/"
+    }
+   ],
+   "id": 1
+  },
+  {
+   "member": "愛宕心響",
+   "type": "感謝",
+   "name": "刑事ドラマのDVD-Box",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "愛宕心響",
+     "costume": "帰り道は遠回りしたくなる",
+     "attribute": "感謝",
+     "path": "c/atago_kokone/kaerimichihatoomawarishitakunaru/"
+    }
+   ],
+   "id": 2
+  },
+  {
+   "member": "愛宕心響",
+   "type": "感謝",
+   "name": "【13thバスラ・感謝】ブルーベリーケーキ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "リフレクト",
+     "label": "リフレクト",
+     "value": "+25%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "愛宕心響",
+     "costume": "13thバスラ (Blue)衣装",
+     "attribute": "感謝",
+     "path": "c/atago_kokone/13thbasura_a/"
+    }
+   ],
+   "id": 3
+  },
+  {
+   "member": "愛宕心響",
+   "type": "笑顔",
+   "name": "唐揚げ定食",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+1,000"
+    }
+   ],
+   "cards": [
+    {
+     "name": "愛宕心響",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/atago_kokone/ohitorisamatengoku/"
+    }
+   ],
+   "id": 4
+  },
+  {
+   "member": "五百城茉央",
+   "type": "努力",
+   "name": "バッグと竹刀",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "五百城茉央",
+     "costume": "心にもないこと",
+     "attribute": "努力",
+     "path": "c/ioki_mao/kokoronimonaikoto/"
+    },
+    {
+     "name": "五百城茉央",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/ioki_mao/hodokyo/"
+    }
+   ],
+   "id": 5
+  },
+  {
+   "member": "五百城茉央",
+   "type": "努力",
+   "name": "五百城茉央のスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "五百城茉央",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/ioki_mao/11thbasura5kisei/"
+    }
+   ],
+   "id": 6
+  },
+  {
+   "member": "五百城茉央",
+   "type": "感謝",
+   "name": "マグロ解体動画",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "会心アピール",
+     "label": "会心アピール",
+     "value": "+50%"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×350"
+    }
+   ],
+   "cards": [
+    {
+     "name": "五百城茉央",
+     "costume": "Monopoly",
+     "attribute": "感謝",
+     "path": "c/ioki_mao/monopoly/"
+    },
+    {
+     "name": "五百城茉央",
+     "costume": "「じゃあね」が切ない",
+     "attribute": "感謝",
+     "path": "c/ioki_mao/jaanegasetsunai/"
+    },
+    {
+     "name": "五百城茉央",
+     "costume": "真夏の全国ツアー2018・アンダー衣装",
+     "attribute": "感謝",
+     "path": "c/ioki_mao/manatsu2018under/"
+    }
+   ],
+   "id": 7
+  },
+  {
+   "member": "五百城茉央",
+   "type": "笑顔",
+   "name": "ジャスミンティーセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×280"
+    }
+   ],
+   "cards": [
+    {
+     "name": "五百城茉央",
+     "costume": "17分間",
+     "attribute": "笑顔",
+     "path": "c/ioki_mao/17hunkan/"
+    },
+    {
+     "name": "五百城茉央",
+     "costume": "チートデイ",
+     "attribute": "笑顔",
+     "path": "c/ioki_mao/cheatday/"
+    }
+   ],
+   "id": 8
+  },
+  {
+   "member": "五百城茉央",
+   "type": "笑顔",
+   "name": "五百城茉央のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×290"
+    }
+   ],
+   "cards": [
+    {
+     "name": "五百城茉央",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/ioki_mao/manatsu2024white/"
+    }
+   ],
+   "id": 9
+  },
+  {
+   "member": "池田瑛紗",
+   "type": "努力",
+   "name": "バスケの審判セット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×280"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    }
+   ],
+   "cards": [
+    {
+     "name": "池田瑛紗",
+     "costume": "Monopoly",
+     "attribute": "努力",
+     "path": "c/ikeda_teresa/monopoly/"
+    },
+    {
+     "name": "池田瑛紗",
+     "costume": "チートデイ",
+     "attribute": "努力",
+     "path": "c/ikeda_teresa/cheatday/"
+    },
+    {
+     "name": "池田瑛紗",
+     "costume": "心にもないこと",
+     "attribute": "努力",
+     "path": "c/ikeda_teresa/kokoronimonaikoto/"
+    }
+   ],
+   "id": 10
+  },
+  {
+   "member": "池田瑛紗",
+   "type": "努力",
+   "name": "【13thバスラ・努力】ショートケーキ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×250"
+    },
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+10%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "池田瑛紗",
+     "costume": "13thバスラ (Blue)衣装",
+     "attribute": "努力",
+     "path": "c/ikeda_teresa/13thbasura_a/"
+    }
+   ],
+   "id": 11
+  },
+  {
+   "member": "池田瑛紗",
+   "type": "感謝",
+   "name": "絵画道具一式",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×280"
+    }
+   ],
+   "cards": [
+    {
+     "name": "池田瑛紗",
+     "costume": "おひとりさま天国",
+     "attribute": "感謝",
+     "path": "c/ikeda_teresa/ohitorisamatengoku/"
+    },
+    {
+     "name": "池田瑛紗",
+     "costume": "ネーブルオレンジ",
+     "attribute": "感謝",
+     "path": "c/ikeda_teresa/navelorange/"
+    },
+    {
+     "name": "池田瑛紗",
+     "costume": "銭湯ラプソディー",
+     "attribute": "感謝",
+     "path": "c/ikeda_teresa/sentorhapsody/"
+    }
+   ],
+   "id": 12
+  },
+  {
+   "member": "池田瑛紗",
+   "type": "感謝",
+   "name": "池田瑛紗のスティックライト",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "池田瑛紗",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "感謝",
+     "path": "c/ikeda_teresa/11thbasura5kisei/"
+    }
+   ],
+   "id": 13
+  },
+  {
+   "member": "池田瑛紗",
+   "type": "笑顔",
+   "name": "高級エビフライ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "池田瑛紗",
+     "costume": "17分間",
+     "attribute": "笑顔",
+     "path": "c/ikeda_teresa/17hunkan/"
+    },
+    {
+     "name": "池田瑛紗",
+     "costume": "歩道橋",
+     "attribute": "笑顔",
+     "path": "c/ikeda_teresa/hodokyo/"
+    }
+   ],
+   "id": 14
+  },
+  {
+   "member": "池田瑛紗",
+   "type": "笑顔",
+   "name": "池田瑛紗のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×290"
+    }
+   ],
+   "cards": [
+    {
+     "name": "池田瑛紗",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/ikeda_teresa/manatsu2024white/"
+    }
+   ],
+   "id": 15
+  },
+  {
+   "member": "一ノ瀬美空",
+   "type": "努力",
+   "name": "アップライトピアノ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×330"
+    },
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    }
+   ],
+   "cards": [
+    {
+     "name": "一ノ瀬美空",
+     "costume": "17分間",
+     "attribute": "努力",
+     "path": "c/ichinose_miku/17hunkan/"
+    },
+    {
+     "name": "一ノ瀬美空",
+     "costume": "Same numbersMV",
+     "attribute": "努力",
+     "path": "c/ichinose_miku/samenumbers/"
+    },
+    {
+     "name": "一ノ瀬美空",
+     "costume": "チャンスは平等",
+     "attribute": "努力",
+     "path": "c/ichinose_miku/chancehabyodo/"
+    }
+   ],
+   "id": 16
+  },
+  {
+   "member": "一ノ瀬美空",
+   "type": "感謝",
+   "name": "しおりとブックカバー",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心アピール",
+     "label": "会心アピール",
+     "value": "+45%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "一ノ瀬美空",
+     "costume": "Monopoly",
+     "attribute": "感謝",
+     "path": "c/ichinose_miku/monopoly/"
+    },
+    {
+     "name": "一ノ瀬美空",
+     "costume": "おひとりさま天国",
+     "attribute": "感謝",
+     "path": "c/ichinose_miku/ohitorisamatengoku/"
+    },
+    {
+     "name": "一ノ瀬美空",
+     "costume": "白米様",
+     "attribute": "感謝",
+     "path": "c/ichinose_miku/hakumaisama/"
+    }
+   ],
+   "id": 17
+  },
+  {
+   "member": "一ノ瀬美空",
+   "type": "笑顔",
+   "name": "スルメセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×170"
+    },
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×190"
+    }
+   ],
+   "cards": [
+    {
+     "name": "一ノ瀬美空",
+     "costume": "「じゃあね」が切ない",
+     "attribute": "笑顔",
+     "path": "c/ichinose_miku/jaanegasetsunai/"
+    },
+    {
+     "name": "一ノ瀬美空",
+     "costume": "心にもないこと",
+     "attribute": "笑顔",
+     "path": "c/ichinose_miku/kokoronimonaikoto/"
+    }
+   ],
+   "id": 18
+  },
+  {
+   "member": "一ノ瀬美空",
+   "type": "笑顔",
+   "name": "一ノ瀬美空のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "一ノ瀬美空",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/ichinose_miku/11thbasura5kisei/"
+    }
+   ],
+   "id": 19
+  },
+  {
+   "member": "一ノ瀬美空",
+   "type": "笑顔",
+   "name": "一ノ瀬美空のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×290"
+    }
+   ],
+   "cards": [
+    {
+     "name": "一ノ瀬美空",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/ichinose_miku/manatsu2024white/"
+    }
+   ],
+   "id": 20
+  },
+  {
+   "member": "伊藤理々杏",
+   "type": "努力",
+   "name": "バトンとトロフィー",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×400"
+    },
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+11%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "伊藤理々杏",
+     "costume": "チャンスは平等",
+     "attribute": "努力",
+     "path": "c/ito_riria/chancehabyodo/"
+    },
+    {
+     "name": "伊藤理々杏",
+     "costume": "悪い成分",
+     "attribute": "努力",
+     "path": "c/ito_riria/waruiseibun/"
+    }
+   ],
+   "id": 21
+  },
+  {
+   "member": "伊藤理々杏",
+   "type": "努力",
+   "name": "伊藤理々杏のスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "伊藤理々杏",
+     "costume": "11thバスラ〜3期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/ito_riria/11thbasura3kisei/"
+    }
+   ],
+   "id": 22
+  },
+  {
+   "member": "伊藤理々杏",
+   "type": "感謝",
+   "name": "シーサーのぬいぐるみ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×350"
+    },
+    {
+     "k": "会心アピール",
+     "label": "会心アピール",
+     "value": "+50%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "伊藤理々杏",
+     "costume": "さざ波は戻らない",
+     "attribute": "感謝",
+     "path": "c/ito_riria/sazanamihamodoranai/"
+    },
+    {
+     "name": "伊藤理々杏",
+     "costume": "交感神経優位",
+     "attribute": "感謝",
+     "path": "c/ito_riria/kokanshinkeiyui/"
+    },
+    {
+     "name": "伊藤理々杏",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "感謝",
+     "path": "c/ito_riria/omoidegatomaranakunaru/"
+    }
+   ],
+   "id": 23
+  },
+  {
+   "member": "伊藤理々杏",
+   "type": "笑顔",
+   "name": "うむくじの天ぷら盛り合わせ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+900"
+    }
+   ],
+   "cards": [
+    {
+     "name": "伊藤理々杏",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/ito_riria/ohitorisamatengoku/"
+    },
+    {
+     "name": "伊藤理々杏",
+     "costume": "純粋とは何か?",
+     "attribute": "笑顔",
+     "path": "c/ito_riria/junsuitohananika/"
+    },
+    {
+     "name": "伊藤理々杏",
+     "costume": "落とし物",
+     "attribute": "笑顔",
+     "path": "c/ito_riria/otoshimono/"
+    }
+   ],
+   "id": 24
+  },
+  {
+   "member": "伊藤理々杏",
+   "type": "笑顔",
+   "name": "伊藤理々杏のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×290"
+    }
+   ],
+   "cards": [
+    {
+     "name": "伊藤理々杏",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/ito_riria/manatsu2024white/"
+    }
+   ],
+   "id": 25
+  },
+  {
+   "member": "井上和",
+   "type": "努力",
+   "name": "和弓と弓道着",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×280"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×400"
+    }
+   ],
+   "cards": [
+    {
+     "name": "井上和",
+     "costume": "Monopoly",
+     "attribute": "努力",
+     "path": "c/inoue_nagi/monopoly/"
+    },
+    {
+     "name": "井上和",
+     "costume": "おひとりさま天国",
+     "attribute": "努力",
+     "path": "c/inoue_nagi/ohitorisamatengoku/"
+    },
+    {
+     "name": "井上和",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/inoue_nagi/hodokyo/"
+    }
+   ],
+   "id": 26
+  },
+  {
+   "member": "井上和",
+   "type": "努力",
+   "name": "井上和のうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "HP上限",
+     "label": "HP上限",
+     "value": "+16%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "井上和",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/inoue_nagi/manatsu2024white/"
+    }
+   ],
+   "id": 27
+  },
+  {
+   "member": "井上和",
+   "type": "感謝",
+   "name": "木炭デッサン",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×180"
+    }
+   ],
+   "cards": [
+    {
+     "name": "井上和",
+     "costume": "17分間",
+     "attribute": "感謝",
+     "path": "c/inoue_nagi/17hunkan/"
+    },
+    {
+     "name": "井上和",
+     "costume": "「じゃあね」が切ない",
+     "attribute": "感謝",
+     "path": "c/inoue_nagi/jaanegasetsunai/"
+    }
+   ],
+   "id": 28
+  },
+  {
+   "member": "井上和",
+   "type": "笑顔",
+   "name": "おはぎセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+12%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "井上和",
+     "costume": "チートデイ",
+     "attribute": "笑顔",
+     "path": "c/inoue_nagi/cheatday/"
+    },
+    {
+     "name": "井上和",
+     "costume": "ネーブルオレンジ",
+     "attribute": "笑顔",
+     "path": "c/inoue_nagi/navelorange/"
+    },
+    {
+     "name": "井上和",
+     "costume": "心にもないこと",
+     "attribute": "笑顔",
+     "path": "c/inoue_nagi/kokoronimonaikoto/"
+    }
+   ],
+   "id": 29
+  },
+  {
+   "member": "井上和",
+   "type": "笑顔",
+   "name": "井上和のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "井上和",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/inoue_nagi/11thbasura5kisei/"
+    }
+   ],
+   "id": 30
+  },
+  {
+   "member": "岩本蓮加",
+   "type": "努力",
+   "name": "ローラースケート一式",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,000"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岩本蓮加",
+     "costume": "ここにはないもの",
+     "attribute": "努力",
+     "path": "c/iwamoto_renka/kokonihanaimono/"
+    },
+    {
+     "name": "岩本蓮加",
+     "costume": "チートデイ",
+     "attribute": "努力",
+     "path": "c/iwamoto_renka/cheatday/"
+    },
+    {
+     "name": "岩本蓮加",
+     "costume": "交感神経優位",
+     "attribute": "努力",
+     "path": "c/iwamoto_renka/kokanshinkeiyui/"
+    }
+   ],
+   "id": 31
+  },
+  {
+   "member": "岩本蓮加",
+   "type": "感謝",
+   "name": "ギター一式",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+950"
+    },
+    {
+     "k": "会心アピール",
+     "label": "会心アピール",
+     "value": "+55%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岩本蓮加",
+     "costume": "チャンスは平等",
+     "attribute": "感謝",
+     "path": "c/iwamoto_renka/chancehabyodo/"
+    },
+    {
+     "name": "岩本蓮加",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "感謝",
+     "path": "c/iwamoto_renka/hitohayumewonidomiru/"
+    }
+   ],
+   "id": 32
+  },
+  {
+   "member": "岩本蓮加",
+   "type": "笑顔",
+   "name": "駄菓子の詰め合わせ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "回避値",
+     "label": "回避値",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×260"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岩本蓮加",
+     "costume": "Monopoly",
+     "attribute": "笑顔",
+     "path": "c/iwamoto_renka/monopoly/"
+    },
+    {
+     "name": "岩本蓮加",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/iwamoto_renka/ohitorisamatengoku/"
+    },
+    {
+     "name": "岩本蓮加",
+     "costume": "逃げ水",
+     "attribute": "笑顔",
+     "path": "c/iwamoto_renka/nigemizu/"
+    }
+   ],
+   "id": 33
+  },
+  {
+   "member": "岩本蓮加",
+   "type": "笑顔",
+   "name": "岩本蓮加のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×200"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×170"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岩本蓮加",
+     "costume": "11thバスラ〜3期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/iwamoto_renka/11thbasura3kisei/"
+    }
+   ],
+   "id": 34
+  },
+  {
+   "member": "岩本蓮加",
+   "type": "笑顔",
+   "name": "岩本蓮加のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×160"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岩本蓮加",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/iwamoto_renka/manatsu2024white/"
+    }
+   ],
+   "id": 35
+  },
+  {
+   "member": "梅澤美波",
+   "type": "努力",
+   "name": "ナイフ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×340"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+900"
+    }
+   ],
+   "cards": [
+    {
+     "name": "梅澤美波",
+     "costume": "チャンスは平等",
+     "attribute": "努力",
+     "path": "c/umezawa_minami/chancehabyodo/"
+    },
+    {
+     "name": "梅澤美波",
+     "costume": "チートデイ",
+     "attribute": "努力",
+     "path": "c/umezawa_minami/cheatday/"
+    },
+    {
+     "name": "梅澤美波",
+     "costume": "銭湯ラプソディー",
+     "attribute": "努力",
+     "path": "c/umezawa_minami/sentorhapsody/"
+    }
+   ],
+   "id": 36
+  },
+  {
+   "member": "梅澤美波",
+   "type": "感謝",
+   "name": "バレーボール&スポーツバッグ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×280"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×400"
+    }
+   ],
+   "cards": [
+    {
+     "name": "梅澤美波",
+     "costume": "Same numbersMV",
+     "attribute": "感謝",
+     "path": "c/umezawa_minami/samenumbers/"
+    },
+    {
+     "name": "梅澤美波",
+     "costume": "おひとりさま天国",
+     "attribute": "感謝",
+     "path": "c/umezawa_minami/ohitorisamatengoku/"
+    },
+    {
+     "name": "梅澤美波",
+     "costume": "ここにはないもの",
+     "attribute": "感謝",
+     "path": "c/umezawa_minami/kokonihanaimono/"
+    }
+   ],
+   "id": 37
+  },
+  {
+   "member": "梅澤美波",
+   "type": "感謝",
+   "name": "梅澤美波のうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "梅澤美波",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/umezawa_minami/manatsu2024white/"
+    }
+   ],
+   "id": 38
+  },
+  {
+   "member": "梅澤美波",
+   "type": "笑顔",
+   "name": "梅干し&マヨネーズ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "梅澤美波",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "笑顔",
+     "path": "c/umezawa_minami/hitohayumewonidomiru/"
+    },
+    {
+     "name": "梅澤美波",
+     "costume": "歩道橋",
+     "attribute": "笑顔",
+     "path": "c/umezawa_minami/hodokyo/"
+    }
+   ],
+   "id": 39
+  },
+  {
+   "member": "梅澤美波",
+   "type": "笑顔",
+   "name": "梅澤美波のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×200"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×170"
+    }
+   ],
+   "cards": [
+    {
+     "name": "梅澤美波",
+     "costume": "11thバスラ〜3期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/umezawa_minami/11thbasura3kisei/"
+    }
+   ],
+   "id": 40
+  },
+  {
+   "member": "遠藤さくら",
+   "type": "努力",
+   "name": "ケース入りのクラリネット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×350"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+20%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "遠藤さくら",
+     "costume": "Actually...",
+     "attribute": "努力",
+     "path": "c/endo_sakura/actually/"
+    },
+    {
+     "name": "遠藤さくら",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/endo_sakura/hodokyo/"
+    }
+   ],
+   "id": 41
+  },
+  {
+   "member": "遠藤さくら",
+   "type": "努力",
+   "name": "遠藤さくらのうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "遠藤さくら",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/endo_sakura/manatsu2024white/"
+    }
+   ],
+   "id": 42
+  },
+  {
+   "member": "遠藤さくら",
+   "type": "感謝",
+   "name": "高級バスセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×380"
+    },
+    {
+     "k": "会心アピール",
+     "label": "会心アピール",
+     "value": "+45%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "遠藤さくら",
+     "costume": "Monopoly",
+     "attribute": "感謝",
+     "path": "c/endo_sakura/monopoly/"
+    },
+    {
+     "name": "遠藤さくら",
+     "costume": "チャンスは平等",
+     "attribute": "感謝",
+     "path": "c/endo_sakura/chancehabyodo/"
+    },
+    {
+     "name": "遠藤さくら",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "感謝",
+     "path": "c/endo_sakura/hitohayumewonidomiru/"
+    }
+   ],
+   "id": 43
+  },
+  {
+   "member": "遠藤さくら",
+   "type": "笑顔",
+   "name": "和菓子のデザートセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×330"
+    }
+   ],
+   "cards": [
+    {
+     "name": "遠藤さくら",
+     "costume": "ここにはないもの",
+     "attribute": "笑顔",
+     "path": "c/endo_sakura/kokonihanaimono/"
+    },
+    {
+     "name": "遠藤さくら",
+     "costume": "チートデイ",
+     "attribute": "笑顔",
+     "path": "c/endo_sakura/cheatday/"
+    }
+   ],
+   "id": 44
+  },
+  {
+   "member": "遠藤さくら",
+   "type": "笑顔",
+   "name": "遠藤さくらのスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "遠藤さくら",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/endo_sakura/11thbasura4kisei/"
+    }
+   ],
+   "id": 45
+  },
+  {
+   "member": "大越ひなの",
+   "type": "努力",
+   "name": "書道具と大きな書道作品",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×160"
+    }
+   ],
+   "cards": [
+    {
+     "name": "大越ひなの",
+     "costume": "インフルエンサー",
+     "attribute": "努力",
+     "path": "c/okoshi_hinano/influencer/"
+    }
+   ],
+   "id": 46
+  },
+  {
+   "member": "大越ひなの",
+   "type": "努力",
+   "name": "【13thバスラ・努力】オペラケーキ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×340"
+    },
+    {
+     "k": "自動HP回復",
+     "label": "自動HP回復",
+     "value": "+8%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "大越ひなの",
+     "costume": "13thバスラ (Blue)衣装",
+     "attribute": "努力",
+     "path": "c/okoshi_hinano/13thbasura_b/"
+    }
+   ],
+   "id": 47
+  },
+  {
+   "member": "大越ひなの",
+   "type": "感謝",
+   "name": "イカ釣りセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+920"
+    }
+   ],
+   "cards": [
+    {
+     "name": "大越ひなの",
+     "costume": "タイムリミット片想い",
+     "attribute": "感謝",
+     "path": "c/okoshi_hinano/timelimitkataomoi/"
+    }
+   ],
+   "id": 48
+  },
+  {
+   "member": "大越ひなの",
+   "type": "笑顔",
+   "name": "ナタデココのデザート",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×180"
+    }
+   ],
+   "cards": [
+    {
+     "name": "大越ひなの",
+     "costume": "帰り道は遠回りしたくなる",
+     "attribute": "笑顔",
+     "path": "c/okoshi_hinano/kaerimichihatoomawarishitakunaru/"
+    }
+   ],
+   "id": 49
+  },
+  {
+   "member": "岡本姫奈",
+   "type": "努力",
+   "name": "バレエコンクール表彰記念品",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×290"
+    },
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×230"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岡本姫奈",
+     "costume": "心にもないこと",
+     "attribute": "努力",
+     "path": "c/okamoto_hina/kokoronimonaikoto/"
+    },
+    {
+     "name": "岡本姫奈",
+     "costume": "銭湯ラプソディー",
+     "attribute": "努力",
+     "path": "c/okamoto_hina/sentorhapsody/"
+    }
+   ],
+   "id": 50
+  },
+  {
+   "member": "岡本姫奈",
+   "type": "努力",
+   "name": "岡本姫奈のスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岡本姫奈",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/okamoto_hina/11thbasura5kisei/"
+    }
+   ],
+   "id": 51
+  },
+  {
+   "member": "岡本姫奈",
+   "type": "感謝",
+   "name": "メイクセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+12%"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×380"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岡本姫奈",
+     "costume": "さざ波は戻らない",
+     "attribute": "感謝",
+     "path": "c/okamoto_hina/sazanamihamodoranai/"
+    },
+    {
+     "name": "岡本姫奈",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "感謝",
+     "path": "c/okamoto_hina/omoidegatomaranakunaru/"
+    },
+    {
+     "name": "岡本姫奈",
+     "costume": "車道側",
+     "attribute": "感謝",
+     "path": "c/okamoto_hina/shadogawa/"
+    }
+   ],
+   "id": 52
+  },
+  {
+   "member": "岡本姫奈",
+   "type": "感謝",
+   "name": "岡本姫奈のうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "回避値",
+     "label": "回避値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岡本姫奈",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/okamoto_hina/manatsu2024white/"
+    }
+   ],
+   "id": 53
+  },
+  {
+   "member": "岡本姫奈",
+   "type": "笑顔",
+   "name": "スイートポテトカップケーキ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岡本姫奈",
+     "costume": "17分間",
+     "attribute": "笑顔",
+     "path": "c/okamoto_hina/17hunkan/"
+    },
+    {
+     "name": "岡本姫奈",
+     "costume": "「じゃあね」が切ない",
+     "attribute": "笑顔",
+     "path": "c/okamoto_hina/jaanegasetsunai/"
+    }
+   ],
+   "id": 54
+  },
+  {
+   "member": "岡本姫奈",
+   "type": "笑顔",
+   "name": "【13thバスラ・笑顔】柑橘タルト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×270"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×220"
+    }
+   ],
+   "cards": [
+    {
+     "name": "岡本姫奈",
+     "costume": "13thバスラ (Blue)衣装",
+     "attribute": "笑顔",
+     "path": "c/okamoto_hina/13thbasura_a/"
+    }
+   ],
+   "id": 55
+  },
+  {
+   "member": "小川彩",
+   "type": "努力",
+   "name": "高速計算機",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "小川彩",
+     "costume": "17分間",
+     "attribute": "努力",
+     "path": "c/ogawa_aya/17hunkan/"
+    },
+    {
+     "name": "小川彩",
+     "costume": "「じゃあね」が切ない",
+     "attribute": "努力",
+     "path": "c/ogawa_aya/jaanegasetsunai/"
+    },
+    {
+     "name": "小川彩",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/ogawa_aya/hodokyo/"
+    }
+   ],
+   "id": 56
+  },
+  {
+   "member": "小川彩",
+   "type": "努力",
+   "name": "小川彩のうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "HP上限",
+     "label": "HP上限",
+     "value": "+16%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "小川彩",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/ogawa_aya/manatsu2024white/"
+    }
+   ],
+   "id": 57
+  },
+  {
+   "member": "小川彩",
+   "type": "感謝",
+   "name": "ドラムキット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "小川彩",
+     "costume": "チートデイ",
+     "attribute": "感謝",
+     "path": "c/ogawa_aya/cheatday/"
+    },
+    {
+     "name": "小川彩",
+     "costume": "心にもないこと",
+     "attribute": "感謝",
+     "path": "c/ogawa_aya/kokoronimonaikoto/"
+    }
+   ],
+   "id": 58
+  },
+  {
+   "member": "小川彩",
+   "type": "感謝",
+   "name": "小川彩のスティックライト",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "小川彩",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "感謝",
+     "path": "c/ogawa_aya/11thbasura5kisei/"
+    }
+   ],
+   "id": 59
+  },
+  {
+   "member": "小川彩",
+   "type": "笑顔",
+   "name": "トマト料理",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×330"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+1,050"
+    }
+   ],
+   "cards": [
+    {
+     "name": "小川彩",
+     "costume": "ファンタスティック3色パン",
+     "attribute": "笑顔",
+     "path": "c/ogawa_aya/fantastic3shokupan/"
+    },
+    {
+     "name": "小川彩",
+     "costume": "白米様",
+     "attribute": "笑顔",
+     "path": "c/ogawa_aya/hakumaisama/"
+    },
+    {
+     "name": "小川彩",
+     "costume": "車道側",
+     "attribute": "笑顔",
+     "path": "c/ogawa_aya/shadogawa/"
+    }
+   ],
+   "id": 60
+  },
+  {
+   "member": "奥田いろは",
+   "type": "努力",
+   "name": "紙芝居セット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×330"
+    }
+   ],
+   "cards": [
+    {
+     "name": "奥田いろは",
+     "costume": "17分間",
+     "attribute": "努力",
+     "path": "c/okuda_iroha/17hunkan/"
+    },
+    {
+     "name": "奥田いろは",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/okuda_iroha/hodokyo/"
+    }
+   ],
+   "id": 61
+  },
+  {
+   "member": "奥田いろは",
+   "type": "努力",
+   "name": "奥田いろはのうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "HP上限",
+     "label": "HP上限",
+     "value": "+16%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "奥田いろは",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/okuda_iroha/manatsu2024white/"
+    }
+   ],
+   "id": 62
+  },
+  {
+   "member": "奥田いろは",
+   "type": "感謝",
+   "name": "ギターセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "奥田いろは",
+     "costume": "日常",
+     "attribute": "感謝",
+     "path": "c/okuda_iroha/nichijo/"
+    },
+    {
+     "name": "奥田いろは",
+     "costume": "落とし物",
+     "attribute": "感謝",
+     "path": "c/okuda_iroha/otoshimono/"
+    },
+    {
+     "name": "奥田いろは",
+     "costume": "車道側",
+     "attribute": "感謝",
+     "path": "c/okuda_iroha/shadogawa/"
+    }
+   ],
+   "id": 63
+  },
+  {
+   "member": "奥田いろは",
+   "type": "笑顔",
+   "name": "あんバターサンドセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+950"
+    },
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×220"
+    }
+   ],
+   "cards": [
+    {
+     "name": "奥田いろは",
+     "costume": "心にもないこと",
+     "attribute": "笑顔",
+     "path": "c/okuda_iroha/kokoronimonaikoto/"
+    },
+    {
+     "name": "奥田いろは",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "笑顔",
+     "path": "c/okuda_iroha/omoidegatomaranakunaru/"
+    }
+   ],
+   "id": 64
+  },
+  {
+   "member": "奥田いろは",
+   "type": "笑顔",
+   "name": "奥田いろはのスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "奥田いろは",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/okuda_iroha/11thbasura5kisei/"
+    }
+   ],
+   "id": 65
+  },
+  {
+   "member": "小津玲奈",
+   "type": "感謝",
+   "name": "宇宙飛行士のオルゴール",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×380"
+    },
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+12%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "小津玲奈",
+     "costume": "制服のマネキン",
+     "attribute": "感謝",
+     "path": "c/ozu_reina/seihukunomanekin/"
+    }
+   ],
+   "id": 66
+  },
+  {
+   "member": "小津玲奈",
+   "type": "笑顔",
+   "name": "激辛スパイス目玉焼きカレー",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×150"
+    }
+   ],
+   "cards": [
+    {
+     "name": "小津玲奈",
+     "costume": "タイムリミット片想い",
+     "attribute": "笑顔",
+     "path": "c/ozu_reina/timelimitkataomoi/"
+    }
+   ],
+   "id": 67
+  },
+  {
+   "member": "海邉朱莉",
+   "type": "努力",
+   "name": "マリンバ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×300"
+    },
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×230"
+    }
+   ],
+   "cards": [
+    {
+     "name": "海邉朱莉",
+     "costume": "タイムリミット片想い",
+     "attribute": "努力",
+     "path": "c/kaibe_akari/timelimitkataomoi/"
+    }
+   ],
+   "id": 68
+  },
+  {
+   "member": "海邉朱莉",
+   "type": "感謝",
+   "name": "愛犬お散歩グッズ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×250"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×260"
+    }
+   ],
+   "cards": [
+    {
+     "name": "海邉朱莉",
+     "costume": "シンクロニシティ",
+     "attribute": "感謝",
+     "path": "c/kaibe_akari/synchronicity/"
+    }
+   ],
+   "id": 69
+  },
+  {
+   "member": "海邉朱莉",
+   "type": "笑顔",
+   "name": "パフェアイス",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "海邉朱莉",
+     "costume": "インフルエンサー",
+     "attribute": "笑顔",
+     "path": "c/kaibe_akari/influencer/"
+    }
+   ],
+   "id": 70
+  },
+  {
+   "member": "賀喜遥香",
+   "type": "努力",
+   "name": "小さい千羽鶴",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×300"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+1,000"
+    }
+   ],
+   "cards": [
+    {
+     "name": "賀喜遥香",
+     "costume": "Monopoly",
+     "attribute": "努力",
+     "path": "c/kaki_haruka/monopoly/"
+    },
+    {
+     "name": "賀喜遥香",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "努力",
+     "path": "c/kaki_haruka/hitohayumewonidomiru/"
+    },
+    {
+     "name": "賀喜遥香",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/kaki_haruka/hodokyo/"
+    }
+   ],
+   "id": 71
+  },
+  {
+   "member": "賀喜遥香",
+   "type": "感謝",
+   "name": "デジタルお絵かきセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "賀喜遥香",
+     "costume": "おひとりさま天国",
+     "attribute": "感謝",
+     "path": "c/kaki_haruka/ohitorisamatengoku/"
+    },
+    {
+     "name": "賀喜遥香",
+     "costume": "チャンスは平等",
+     "attribute": "感謝",
+     "path": "c/kaki_haruka/chancehabyodo/"
+    }
+   ],
+   "id": 72
+  },
+  {
+   "member": "賀喜遥香",
+   "type": "感謝",
+   "name": "賀喜遥香のスティックライト",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "賀喜遥香",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "感謝",
+     "path": "c/kaki_haruka/11thbasura4kisei/"
+    }
+   ],
+   "id": 73
+  },
+  {
+   "member": "賀喜遥香",
+   "type": "笑顔",
+   "name": "生牡蠣",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×300"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+1,150"
+    }
+   ],
+   "cards": [
+    {
+     "name": "賀喜遥香",
+     "costume": "Same numbersMV",
+     "attribute": "笑顔",
+     "path": "c/kaki_haruka/samenumbers/"
+    },
+    {
+     "name": "賀喜遥香",
+     "costume": "ここにはないもの",
+     "attribute": "笑顔",
+     "path": "c/kaki_haruka/kokonihanaimono/"
+    },
+    {
+     "name": "賀喜遥香",
+     "costume": "チートデイ",
+     "attribute": "笑顔",
+     "path": "c/kaki_haruka/cheatday/"
+    }
+   ],
+   "id": 74
+  },
+  {
+   "member": "賀喜遥香",
+   "type": "笑顔",
+   "name": "賀喜遥香のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×160"
+    }
+   ],
+   "cards": [
+    {
+     "name": "賀喜遥香",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/kaki_haruka/manatsu2024white/"
+    }
+   ],
+   "id": 75
+  },
+  {
+   "member": "金川紗耶",
+   "type": "努力",
+   "name": "CDと歌詞カード",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "金川紗耶",
+     "costume": "チートデイ",
+     "attribute": "努力",
+     "path": "c/kanagawa_saya/cheatday/"
+    },
+    {
+     "name": "金川紗耶",
+     "costume": "銭湯ラプソディー",
+     "attribute": "努力",
+     "path": "c/kanagawa_saya/sentorhapsody/"
+    }
+   ],
+   "id": 76
+  },
+  {
+   "member": "金川紗耶",
+   "type": "感謝",
+   "name": "ヘアスプレーとドライヤー",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,000"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×350"
+    }
+   ],
+   "cards": [
+    {
+     "name": "金川紗耶",
+     "costume": "ここにはないもの",
+     "attribute": "感謝",
+     "path": "c/kanagawa_saya/kokonihanaimono/"
+    },
+    {
+     "name": "金川紗耶",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "感謝",
+     "path": "c/kanagawa_saya/hitohayumewonidomiru/"
+    },
+    {
+     "name": "金川紗耶",
+     "costume": "車道側",
+     "attribute": "感謝",
+     "path": "c/kanagawa_saya/shadogawa/"
+    }
+   ],
+   "id": 77
+  },
+  {
+   "member": "金川紗耶",
+   "type": "感謝",
+   "name": "金川紗耶のうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "金川紗耶",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/kanagawa_saya/manatsu2024white/"
+    }
+   ],
+   "id": 78
+  },
+  {
+   "member": "金川紗耶",
+   "type": "笑顔",
+   "name": "海鮮丼",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×190"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+1,100"
+    }
+   ],
+   "cards": [
+    {
+     "name": "金川紗耶",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/kanagawa_saya/ohitorisamatengoku/"
+    },
+    {
+     "name": "金川紗耶",
+     "costume": "歩道橋",
+     "attribute": "笑顔",
+     "path": "c/kanagawa_saya/hodokyo/"
+    }
+   ],
+   "id": 79
+  },
+  {
+   "member": "金川紗耶",
+   "type": "笑顔",
+   "name": "金川紗耶のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "金川紗耶",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/kanagawa_saya/11thbasura4kisei/"
+    }
+   ],
+   "id": 80
+  },
+  {
+   "member": "川﨑桜",
+   "type": "努力",
+   "name": "フィギュアスケートセット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×180"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川﨑桜",
+     "costume": "心にもないこと",
+     "attribute": "努力",
+     "path": "c/kawasaki_sakura/kokoronimonaikoto/"
+    },
+    {
+     "name": "川﨑桜",
+     "costume": "銭湯ラプソディー",
+     "attribute": "努力",
+     "path": "c/kawasaki_sakura/sentorhapsody/"
+    }
+   ],
+   "id": 81
+  },
+  {
+   "member": "川﨑桜",
+   "type": "感謝",
+   "name": "ファッションアイテム",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×290"
+    },
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×230"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川﨑桜",
+     "costume": "チートデイ",
+     "attribute": "感謝",
+     "path": "c/kawasaki_sakura/cheatday/"
+    }
+   ],
+   "id": 82
+  },
+  {
+   "member": "川﨑桜",
+   "type": "感謝",
+   "name": "川﨑桜のスティックライト",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川﨑桜",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "感謝",
+     "path": "c/kawasaki_sakura/11thbasura5kisei/"
+    }
+   ],
+   "id": 83
+  },
+  {
+   "member": "川﨑桜",
+   "type": "感謝",
+   "name": "川﨑桜のうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "回避値",
+     "label": "回避値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川﨑桜",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/kawasaki_sakura/manatsu2024white/"
+    }
+   ],
+   "id": 84
+  },
+  {
+   "member": "川﨑桜",
+   "type": "笑顔",
+   "name": "チェリーパイ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×180"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×180"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川﨑桜",
+     "costume": "17分間",
+     "attribute": "笑顔",
+     "path": "c/kawasaki_sakura/17hunkan/"
+    },
+    {
+     "name": "川﨑桜",
+     "costume": "チャンスは平等",
+     "attribute": "笑顔",
+     "path": "c/kawasaki_sakura/chancehabyodo/"
+    },
+    {
+     "name": "川﨑桜",
+     "costume": "歩道橋",
+     "attribute": "笑顔",
+     "path": "c/kawasaki_sakura/hodokyo/"
+    }
+   ],
+   "id": 85
+  },
+  {
+   "member": "川﨑桜",
+   "type": "笑顔",
+   "name": "【13thバスラ・笑顔】バナナミルフィーユ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "リフレクト",
+     "label": "リフレクト",
+     "value": "+25%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川﨑桜",
+     "costume": "13thバスラ (Blue)衣装",
+     "attribute": "笑顔",
+     "path": "c/kawasaki_sakura/13thbasura_c/"
+    }
+   ],
+   "id": 86
+  },
+  {
+   "member": "川端晃菜",
+   "type": "努力",
+   "name": "乃木坂46楽曲とジャグリングボール",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+12%"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×380"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川端晃菜",
+     "costume": "インフルエンサー",
+     "attribute": "努力",
+     "path": "c/kawabata_hina/influencer/"
+    }
+   ],
+   "id": 87
+  },
+  {
+   "member": "川端晃菜",
+   "type": "感謝",
+   "name": "乃木坂46のグッズセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+800"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川端晃菜",
+     "costume": "タイムリミット片想い",
+     "attribute": "感謝",
+     "path": "c/kawabata_hina/timelimitkataomoi/"
+    }
+   ],
+   "id": 88
+  },
+  {
+   "member": "川端晃菜",
+   "type": "笑顔",
+   "name": "トマトづくし料理",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×270"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×230"
+    }
+   ],
+   "cards": [
+    {
+     "name": "川端晃菜",
+     "costume": "シンクロニシティ",
+     "attribute": "笑顔",
+     "path": "c/kawabata_hina/synchronicity/"
+    }
+   ],
+   "id": 89
+  },
+  {
+   "member": "久保史緒里",
+   "type": "努力",
+   "name": "チア衣装の犬のぬいぐるみ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×260"
+    },
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+10%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "久保史緒里",
+     "costume": "Actually...",
+     "attribute": "努力",
+     "path": "c/kubo_shiori/actually/"
+    },
+    {
+     "name": "久保史緒里",
+     "costume": "チャンスは平等",
+     "attribute": "努力",
+     "path": "c/kubo_shiori/chancehabyodo/"
+    }
+   ],
+   "id": 90
+  },
+  {
+   "member": "久保史緒里",
+   "type": "努力",
+   "name": "久保史緒里のうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "HP上限",
+     "label": "HP上限",
+     "value": "+16%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "久保史緒里",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/kubo_shiori/manatsu2024white/"
+    }
+   ],
+   "id": 91
+  },
+  {
+   "member": "久保史緒里",
+   "type": "感謝",
+   "name": "乃木坂ファングッズ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×320"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "久保史緒里",
+     "costume": "Monopoly",
+     "attribute": "感謝",
+     "path": "c/kubo_shiori/monopoly/"
+    },
+    {
+     "name": "久保史緒里",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "感謝",
+     "path": "c/kubo_shiori/hitohayumewonidomiru/"
+    }
+   ],
+   "id": 92
+  },
+  {
+   "member": "久保史緒里",
+   "type": "笑顔",
+   "name": "牛タン",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×180"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×380"
+    }
+   ],
+   "cards": [
+    {
+     "name": "久保史緒里",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/kubo_shiori/ohitorisamatengoku/"
+    },
+    {
+     "name": "久保史緒里",
+     "costume": "チートデイ",
+     "attribute": "笑顔",
+     "path": "c/kubo_shiori/cheatday/"
+    }
+   ],
+   "id": 93
+  },
+  {
+   "member": "久保史緒里",
+   "type": "笑顔",
+   "name": "久保史緒里のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×200"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×170"
+    }
+   ],
+   "cards": [
+    {
+     "name": "久保史緒里",
+     "costume": "11thバスラ〜3期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/kubo_shiori/11thbasura3kisei/"
+    }
+   ],
+   "id": 94
+  },
+  {
+   "member": "黒見明香",
+   "type": "努力",
+   "name": "中国剣とチャイナ服",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×430"
+    },
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+10%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "黒見明香",
+     "costume": "Monopoly",
+     "attribute": "努力",
+     "path": "c/kuromi_haruka/monopoly/"
+    },
+    {
+     "name": "黒見明香",
+     "costume": "車道側",
+     "attribute": "努力",
+     "path": "c/kuromi_haruka/shadogawa/"
+    }
+   ],
+   "id": 95
+  },
+  {
+   "member": "黒見明香",
+   "type": "感謝",
+   "name": "カンフースターのフィギュア",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+14%"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,000"
+    }
+   ],
+   "cards": [
+    {
+     "name": "黒見明香",
+     "costume": "落とし物",
+     "attribute": "感謝",
+     "path": "c/kuromi_haruka/otoshimono/"
+    },
+    {
+     "name": "黒見明香",
+     "costume": "踏んでしまった",
+     "attribute": "感謝",
+     "path": "c/kuromi_haruka/hundeshimatta/"
+    }
+   ],
+   "id": 96
+  },
+  {
+   "member": "黒見明香",
+   "type": "感謝",
+   "name": "黒見明香のうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "黒見明香",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/kuromi_haruka/manatsu2024white/"
+    }
+   ],
+   "id": 97
+  },
+  {
+   "member": "黒見明香",
+   "type": "笑顔",
+   "name": "焼き小籠包詰め合わせ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×160"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+1,050"
+    }
+   ],
+   "cards": [
+    {
+     "name": "黒見明香",
+     "costume": "さざ波は戻らない",
+     "attribute": "笑顔",
+     "path": "c/kuromi_haruka/sazanamihamodoranai/"
+    },
+    {
+     "name": "黒見明香",
+     "costume": "交感神経優位",
+     "attribute": "笑顔",
+     "path": "c/kuromi_haruka/kokanshinkeiyui/"
+    },
+    {
+     "name": "黒見明香",
+     "costume": "悪い成分",
+     "attribute": "笑顔",
+     "path": "c/kuromi_haruka/waruiseibun/"
+    }
+   ],
+   "id": 98
+  },
+  {
+   "member": "黒見明香",
+   "type": "笑顔",
+   "name": "黒見明香のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "黒見明香",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/kuromi_haruka/11thbasura4kisei/"
+    }
+   ],
+   "id": 99
+  },
+  {
+   "member": "佐藤璃果",
+   "type": "努力",
+   "name": "トランペット一式",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×280"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×220"
+    }
+   ],
+   "cards": [
+    {
+     "name": "佐藤璃果",
+     "costume": "ぐるぐるカーテン",
+     "attribute": "努力",
+     "path": "c/sato_rika/gurugurucurtain/"
+    },
+    {
+     "name": "佐藤璃果",
+     "costume": "不道徳な夏MV",
+     "attribute": "努力",
+     "path": "c/sato_rika/hudotokunanatsu/"
+    },
+    {
+     "name": "佐藤璃果",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "努力",
+     "path": "c/sato_rika/omoidegatomaranakunaru/"
+    }
+   ],
+   "id": 100
+  },
+  {
+   "member": "佐藤璃果",
+   "type": "努力",
+   "name": "佐藤璃果のうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "佐藤璃果",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/sato_rika/manatsu2024white/"
+    }
+   ],
+   "id": 101
+  },
+  {
+   "member": "佐藤璃果",
+   "type": "感謝",
+   "name": "ノートパソコン",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×330"
+    },
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×210"
+    }
+   ],
+   "cards": [
+    {
+     "name": "佐藤璃果",
+     "costume": "踏んでしまった",
+     "attribute": "感謝",
+     "path": "c/sato_rika/hundeshimatta/"
+    },
+    {
+     "name": "佐藤璃果",
+     "costume": "車道側",
+     "attribute": "感謝",
+     "path": "c/sato_rika/shadogawa/"
+    }
+   ],
+   "id": 102
+  },
+  {
+   "member": "佐藤璃果",
+   "type": "感謝",
+   "name": "佐藤璃果のスティックライト",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "佐藤璃果",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "感謝",
+     "path": "c/sato_rika/11thbasura4kisei/"
+    }
+   ],
+   "id": 103
+  },
+  {
+   "member": "佐藤璃果",
+   "type": "笑顔",
+   "name": "焼き芋器",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×330"
+    },
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×350"
+    }
+   ],
+   "cards": [
+    {
+     "name": "佐藤璃果",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "笑顔",
+     "path": "c/sato_rika/hitohayumewonidomiru/"
+    },
+    {
+     "name": "佐藤璃果",
+     "costume": "落とし物",
+     "attribute": "笑顔",
+     "path": "c/sato_rika/otoshimono/"
+    }
+   ],
+   "id": 104
+  },
+  {
+   "member": "柴田柚菜",
+   "type": "努力",
+   "name": "新体操セット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×260"
+    },
+    {
+     "k": "リフレクト",
+     "label": "リフレクト",
+     "value": "+20%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "柴田柚菜",
+     "costume": "Monopoly",
+     "attribute": "努力",
+     "path": "c/shibata_yuna/monopoly/"
+    },
+    {
+     "name": "柴田柚菜",
+     "costume": "交感神経優位",
+     "attribute": "努力",
+     "path": "c/shibata_yuna/kokanshinkeiyui/"
+    },
+    {
+     "name": "柴田柚菜",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "努力",
+     "path": "c/shibata_yuna/hitohayumewonidomiru/"
+    }
+   ],
+   "id": 105
+  },
+  {
+   "member": "柴田柚菜",
+   "type": "努力",
+   "name": "柴田柚菜のスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "柴田柚菜",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/shibata_yuna/11thbasura4kisei/"
+    }
+   ],
+   "id": 106
+  },
+  {
+   "member": "柴田柚菜",
+   "type": "感謝",
+   "name": "野球の応援セット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "回避値",
+     "label": "回避値",
+     "value": "+C.Rank×350"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,000"
+    }
+   ],
+   "cards": [
+    {
+     "name": "柴田柚菜",
+     "costume": "ここにはないもの",
+     "attribute": "感謝",
+     "path": "c/shibata_yuna/kokonihanaimono/"
+    },
+    {
+     "name": "柴田柚菜",
+     "costume": "車道側",
+     "attribute": "感謝",
+     "path": "c/shibata_yuna/shadogawa/"
+    }
+   ],
+   "id": 107
+  },
+  {
+   "member": "柴田柚菜",
+   "type": "感謝",
+   "name": "柴田柚菜のうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "柴田柚菜",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/shibata_yuna/manatsu2024white/"
+    }
+   ],
+   "id": 108
+  },
+  {
+   "member": "柴田柚菜",
+   "type": "笑顔",
+   "name": "オムライスとデザートセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×190"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "柴田柚菜",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/shibata_yuna/ohitorisamatengoku/"
+    },
+    {
+     "name": "柴田柚菜",
+     "costume": "落とし物",
+     "attribute": "笑顔",
+     "path": "c/shibata_yuna/otoshimono/"
+    }
+   ],
+   "id": 109
+  },
+  {
+   "member": "菅原咲月",
+   "type": "努力",
+   "name": "バスケットボールセット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×180"
+    }
+   ],
+   "cards": [
+    {
+     "name": "菅原咲月",
+     "costume": "17分間",
+     "attribute": "努力",
+     "path": "c/sugawara_satsuki/17hunkan/"
+    },
+    {
+     "name": "菅原咲月",
+     "costume": "車道側",
+     "attribute": "努力",
+     "path": "c/sugawara_satsuki/shadogawa/"
+    }
+   ],
+   "id": 110
+  },
+  {
+   "member": "菅原咲月",
+   "type": "感謝",
+   "name": "甘めの卵焼き",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×290"
+    }
+   ],
+   "cards": [
+    {
+     "name": "菅原咲月",
+     "costume": "心にもないこと",
+     "attribute": "感謝",
+     "path": "c/sugawara_satsuki/kokoronimonaikoto/"
+    },
+    {
+     "name": "菅原咲月",
+     "costume": "銭湯ラプソディー",
+     "attribute": "感謝",
+     "path": "c/sugawara_satsuki/sentorhapsody/"
+    }
+   ],
+   "id": 111
+  },
+  {
+   "member": "菅原咲月",
+   "type": "感謝",
+   "name": "菅原咲月のスティックライト",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "菅原咲月",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "感謝",
+     "path": "c/sugawara_satsuki/11thbasura5kisei/"
+    }
+   ],
+   "id": 112
+  },
+  {
+   "member": "菅原咲月",
+   "type": "感謝",
+   "name": "菅原咲月のうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "回避値",
+     "label": "回避値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "菅原咲月",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/sugawara_satsuki/manatsu2024white/"
+    }
+   ],
+   "id": 113
+  },
+  {
+   "member": "菅原咲月",
+   "type": "笑顔",
+   "name": "ドライフルーツパウンドケーキ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "菅原咲月",
+     "costume": "Monopoly",
+     "attribute": "笑顔",
+     "path": "c/sugawara_satsuki/monopoly/"
+    },
+    {
+     "name": "菅原咲月",
+     "costume": "ジコチューで行こう!",
+     "attribute": "笑顔",
+     "path": "c/sugawara_satsuki/jikochudeiko/"
+    },
+    {
+     "name": "菅原咲月",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "笑顔",
+     "path": "c/sugawara_satsuki/hitohayumewonidomiru/"
+    }
+   ],
+   "id": 114
+  },
+  {
+   "member": "鈴木佑捺",
+   "type": "努力",
+   "name": "好運お守りと巫女衣装",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "鈴木佑捺",
+     "costume": "帰り道は遠回りしたくなる",
+     "attribute": "努力",
+     "path": "c/suzuki_yuna/kaerimichihatoomawarishitakunaru/"
+    }
+   ],
+   "id": 115
+  },
+  {
+   "member": "鈴木佑捺",
+   "type": "感謝",
+   "name": "茶道のお稽古道具セット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,000"
+    }
+   ],
+   "cards": [
+    {
+     "name": "鈴木佑捺",
+     "costume": "歩道橋",
+     "attribute": "感謝",
+     "path": "c/suzuki_yuna/hodokyo/"
+    }
+   ],
+   "id": 116
+  },
+  {
+   "member": "鈴木佑捺",
+   "type": "笑顔",
+   "name": "おにぎり定食",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×170"
+    },
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "鈴木佑捺",
+     "costume": "タイムリミット片想い",
+     "attribute": "笑顔",
+     "path": "c/suzuki_yuna/timelimitkataomoi/"
+    }
+   ],
+   "id": 117
+  },
+  {
+   "member": "瀬戸口心月",
+   "type": "努力",
+   "name": "チア用品一式",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+800"
+    }
+   ],
+   "cards": [
+    {
+     "name": "瀬戸口心月",
+     "costume": "タイムリミット片想い",
+     "attribute": "努力",
+     "path": "c/setoguchi_mitsuki/timelimitkataomoi/"
+    }
+   ],
+   "id": 118
+  },
+  {
+   "member": "瀬戸口心月",
+   "type": "感謝",
+   "name": "ヘアスタイリンググッズ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "瀬戸口心月",
+     "costume": "帰り道は遠回りしたくなる",
+     "attribute": "感謝",
+     "path": "c/setoguchi_mitsuki/kaerimichihatoomawarishitakunaru/"
+    }
+   ],
+   "id": 119
+  },
+  {
+   "member": "瀬戸口心月",
+   "type": "笑顔",
+   "name": "高級梅干しセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "瀬戸口心月",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/setoguchi_mitsuki/ohitorisamatengoku/"
+    }
+   ],
+   "id": 120
+  },
+  {
+   "member": "田村真佑",
+   "type": "努力",
+   "name": "ソフトボール用具一式",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "リフレクト",
+     "label": "リフレクト",
+     "value": "+25%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "田村真佑",
+     "costume": "ここにはないもの",
+     "attribute": "努力",
+     "path": "c/tamura_mayu/kokonihanaimono/"
+    },
+    {
+     "name": "田村真佑",
+     "costume": "チャンスは平等",
+     "attribute": "努力",
+     "path": "c/tamura_mayu/chancehabyodo/"
+    }
+   ],
+   "id": 121
+  },
+  {
+   "member": "田村真佑",
+   "type": "努力",
+   "name": "田村真佑のスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "田村真佑",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/tamura_mayu/11thbasura4kisei/"
+    }
+   ],
+   "id": 122
+  },
+  {
+   "member": "田村真佑",
+   "type": "努力",
+   "name": "田村真佑のうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "田村真佑",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/tamura_mayu/manatsu2024white/"
+    }
+   ],
+   "id": 123
+  },
+  {
+   "member": "田村真佑",
+   "type": "感謝",
+   "name": "ビリヤードセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "田村真佑",
+     "costume": "Monopoly",
+     "attribute": "感謝",
+     "path": "c/tamura_mayu/monopoly/"
+    },
+    {
+     "name": "田村真佑",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "感謝",
+     "path": "c/tamura_mayu/hitohayumewonidomiru/"
+    },
+    {
+     "name": "田村真佑",
+     "costume": "銭湯ラプソディー",
+     "attribute": "感謝",
+     "path": "c/tamura_mayu/sentorhapsody/"
+    }
+   ],
+   "id": 124
+  },
+  {
+   "member": "田村真佑",
+   "type": "笑顔",
+   "name": "ビーフシチューセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+14%"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+900"
+    }
+   ],
+   "cards": [
+    {
+     "name": "田村真佑",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/tamura_mayu/ohitorisamatengoku/"
+    },
+    {
+     "name": "田村真佑",
+     "costume": "チートデイ",
+     "attribute": "笑顔",
+     "path": "c/tamura_mayu/cheatday/"
+    },
+    {
+     "name": "田村真佑",
+     "costume": "不道徳な夏MV",
+     "attribute": "笑顔",
+     "path": "c/tamura_mayu/hudotokunanatsu/"
+    }
+   ],
+   "id": 125
+  },
+  {
+   "member": "筒井あやめ",
+   "type": "努力",
+   "name": "掛け軸",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×210"
+    }
+   ],
+   "cards": [
+    {
+     "name": "筒井あやめ",
+     "costume": "Monopoly",
+     "attribute": "努力",
+     "path": "c/tsutsui_ayame/monopoly/"
+    },
+    {
+     "name": "筒井あやめ",
+     "costume": "好きというのはロックだぜ!",
+     "attribute": "努力",
+     "path": "c/tsutsui_ayame/sukitoiunoharockdaze/"
+    },
+    {
+     "name": "筒井あやめ",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/tsutsui_ayame/hodokyo/"
+    }
+   ],
+   "id": 126
+  },
+  {
+   "member": "筒井あやめ",
+   "type": "努力",
+   "name": "筒井あやめのスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "筒井あやめ",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/tsutsui_ayame/11thbasura4kisei/"
+    }
+   ],
+   "id": 127
+  },
+  {
+   "member": "筒井あやめ",
+   "type": "努力",
+   "name": "筒井あやめのうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "筒井あやめ",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/tsutsui_ayame/manatsu2024white/"
+    }
+   ],
+   "id": 128
+  },
+  {
+   "member": "筒井あやめ",
+   "type": "感謝",
+   "name": "手作り編み物",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×200"
+    },
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×340"
+    }
+   ],
+   "cards": [
+    {
+     "name": "筒井あやめ",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "感謝",
+     "path": "c/tsutsui_ayame/hitohayumewonidomiru/"
+    },
+    {
+     "name": "筒井あやめ",
+     "costume": "車道側",
+     "attribute": "感謝",
+     "path": "c/tsutsui_ayame/shadogawa/"
+    }
+   ],
+   "id": 129
+  },
+  {
+   "member": "筒井あやめ",
+   "type": "笑顔",
+   "name": "パンケーキとメロンソーダ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×330"
+    },
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×350"
+    }
+   ],
+   "cards": [
+    {
+     "name": "筒井あやめ",
+     "costume": "おひとりさま天国",
+     "attribute": "笑顔",
+     "path": "c/tsutsui_ayame/ohitorisamatengoku/"
+    },
+    {
+     "name": "筒井あやめ",
+     "costume": "チートデイ",
+     "attribute": "笑顔",
+     "path": "c/tsutsui_ayame/cheatday/"
+    }
+   ],
+   "id": 130
+  },
+  {
+   "member": "冨里奈央",
+   "type": "努力",
+   "name": "大当たりアイスバー",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×150"
+    }
+   ],
+   "cards": [
+    {
+     "name": "冨里奈央",
+     "costume": "Monopoly",
+     "attribute": "努力",
+     "path": "c/tomisato_nao/monopoly/"
+    },
+    {
+     "name": "冨里奈央",
+     "costume": "「じゃあね」が切ない",
+     "attribute": "努力",
+     "path": "c/tomisato_nao/jaanegasetsunai/"
+    }
+   ],
+   "id": 131
+  },
+  {
+   "member": "冨里奈央",
+   "type": "感謝",
+   "name": "動物の動画",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×330"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,050"
+    }
+   ],
+   "cards": [
+    {
+     "name": "冨里奈央",
+     "costume": "チートデイ",
+     "attribute": "感謝",
+     "path": "c/tomisato_nao/cheatday/"
+    },
+    {
+     "name": "冨里奈央",
+     "costume": "心にもないこと",
+     "attribute": "感謝",
+     "path": "c/tomisato_nao/kokoronimonaikoto/"
+    },
+    {
+     "name": "冨里奈央",
+     "costume": "車道側",
+     "attribute": "感謝",
+     "path": "c/tomisato_nao/shadogawa/"
+    }
+   ],
+   "id": 132
+  },
+  {
+   "member": "冨里奈央",
+   "type": "笑顔",
+   "name": "高級洋菓子セット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×180"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    }
+   ],
+   "cards": [
+    {
+     "name": "冨里奈央",
+     "costume": "17分間",
+     "attribute": "笑顔",
+     "path": "c/tomisato_nao/17hunkan/"
+    },
+    {
+     "name": "冨里奈央",
+     "costume": "銭湯ラプソディー",
+     "attribute": "笑顔",
+     "path": "c/tomisato_nao/sentorhapsody/"
+    }
+   ],
+   "id": 133
+  },
+  {
+   "member": "冨里奈央",
+   "type": "笑顔",
+   "name": "冨里奈央のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "冨里奈央",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/tomisato_nao/11thbasura5kisei/"
+    }
+   ],
+   "id": 134
+  },
+  {
+   "member": "冨里奈央",
+   "type": "笑顔",
+   "name": "冨里奈央のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×290"
+    }
+   ],
+   "cards": [
+    {
+     "name": "冨里奈央",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/tomisato_nao/manatsu2024white/"
+    }
+   ],
+   "id": 135
+  },
+  {
+   "member": "中西アルノ",
+   "type": "努力",
+   "name": "レコーディングセット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+12%"
+    },
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×230"
+    }
+   ],
+   "cards": [
+    {
+     "name": "中西アルノ",
+     "costume": "「じゃあね」が切ない",
+     "attribute": "努力",
+     "path": "c/nakanishi_aruno/jaanegasetsunai/"
+    },
+    {
+     "name": "中西アルノ",
+     "costume": "心にもないこと",
+     "attribute": "努力",
+     "path": "c/nakanishi_aruno/kokoronimonaikoto/"
+    }
+   ],
+   "id": 136
+  },
+  {
+   "member": "中西アルノ",
+   "type": "努力",
+   "name": "中西アルノのスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "中西アルノ",
+     "costume": "11thバスラ〜5期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/nakanishi_aruno/11thbasura5kisei/"
+    }
+   ],
+   "id": 137
+  },
+  {
+   "member": "中西アルノ",
+   "type": "感謝",
+   "name": "スペシャルヤモリTシャツ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×290"
+    }
+   ],
+   "cards": [
+    {
+     "name": "中西アルノ",
+     "costume": "17分間",
+     "attribute": "感謝",
+     "path": "c/nakanishi_aruno/17hunkan/"
+    },
+    {
+     "name": "中西アルノ",
+     "costume": "チートデイ",
+     "attribute": "感謝",
+     "path": "c/nakanishi_aruno/cheatday/"
+    }
+   ],
+   "id": 138
+  },
+  {
+   "member": "中西アルノ",
+   "type": "感謝",
+   "name": "中西アルノのうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "回避値",
+     "label": "回避値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "中西アルノ",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/nakanishi_aruno/manatsu2024white/"
+    }
+   ],
+   "id": 139
+  },
+  {
+   "member": "中西アルノ",
+   "type": "笑顔",
+   "name": "アニマルマカロンケーキ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+1,050"
+    },
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×330"
+    }
+   ],
+   "cards": [
+    {
+     "name": "中西アルノ",
+     "costume": "Route 246",
+     "attribute": "笑顔",
+     "path": "c/nakanishi_aruno/route246/"
+    },
+    {
+     "name": "中西アルノ",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "笑顔",
+     "path": "c/nakanishi_aruno/omoidegatomaranakunaru/"
+    },
+    {
+     "name": "中西アルノ",
+     "costume": "歩道橋",
+     "attribute": "笑顔",
+     "path": "c/nakanishi_aruno/hodokyo/"
+    }
+   ],
+   "id": 140
+  },
+  {
+   "member": "長嶋凛桜",
+   "type": "努力",
+   "name": "フラダンス衣装とウリウリ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×170"
+    }
+   ],
+   "cards": [
+    {
+     "name": "長嶋凛桜",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/nagashima_rio/hodokyo/"
+    }
+   ],
+   "id": 141
+  },
+  {
+   "member": "長嶋凛桜",
+   "type": "感謝",
+   "name": "便せんセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×300"
+    },
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×230"
+    }
+   ],
+   "cards": [
+    {
+     "name": "長嶋凛桜",
+     "costume": "タイムリミット片想い",
+     "attribute": "感謝",
+     "path": "c/nagashima_rio/timelimitkataomoi/"
+    }
+   ],
+   "id": 142
+  },
+  {
+   "member": "長嶋凛桜",
+   "type": "笑顔",
+   "name": "高級わらび餅",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+850"
+    }
+   ],
+   "cards": [
+    {
+     "name": "長嶋凛桜",
+     "costume": "帰り道は遠回りしたくなる",
+     "attribute": "笑顔",
+     "path": "c/nagashima_rio/kaerimichihatoomawarishitakunaru/"
+    }
+   ],
+   "id": 143
+  },
+  {
+   "member": "林瑠奈",
+   "type": "努力",
+   "name": "手話番組",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+1,000"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "林瑠奈",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "努力",
+     "path": "c/hayashi_runa/hitohayumewonidomiru/"
+    },
+    {
+     "name": "林瑠奈",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/hayashi_runa/hodokyo/"
+    }
+   ],
+   "id": 144
+  },
+  {
+   "member": "林瑠奈",
+   "type": "努力",
+   "name": "林瑠奈のスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "林瑠奈",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/hayashi_runa/11thbasura4kisei/"
+    }
+   ],
+   "id": 145
+  },
+  {
+   "member": "林瑠奈",
+   "type": "感謝",
+   "name": "へんなTシャツセット",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×150"
+    },
+    {
+     "k": "HP吸収",
+     "label": "HP吸収",
+     "value": "+15%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "林瑠奈",
+     "costume": "さざ波は戻らない",
+     "attribute": "感謝",
+     "path": "c/hayashi_runa/sazanamihamodoranai/"
+    },
+    {
+     "name": "林瑠奈",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "感謝",
+     "path": "c/hayashi_runa/omoidegatomaranakunaru/"
+    },
+    {
+     "name": "林瑠奈",
+     "costume": "車道側",
+     "attribute": "感謝",
+     "path": "c/hayashi_runa/shadogawa/"
+    }
+   ],
+   "id": 146
+  },
+  {
+   "member": "林瑠奈",
+   "type": "笑顔",
+   "name": "もやしの炒め物",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×300"
+    }
+   ],
+   "cards": [
+    {
+     "name": "林瑠奈",
+     "costume": "ここにはないもの",
+     "attribute": "笑顔",
+     "path": "c/hayashi_runa/kokonihanaimono/"
+    },
+    {
+     "name": "林瑠奈",
+     "costume": "落とし物",
+     "attribute": "笑顔",
+     "path": "c/hayashi_runa/otoshimono/"
+    }
+   ],
+   "id": 147
+  },
+  {
+   "member": "林瑠奈",
+   "type": "笑顔",
+   "name": "林瑠奈のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×160"
+    }
+   ],
+   "cards": [
+    {
+     "name": "林瑠奈",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/hayashi_runa/manatsu2024white/"
+    }
+   ],
+   "id": 148
+  },
+  {
+   "member": "増田三莉音",
+   "type": "努力",
+   "name": "お菓子作りセット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×280"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×240"
+    }
+   ],
+   "cards": [
+    {
+     "name": "増田三莉音",
+     "costume": "帰り道は遠回りしたくなる",
+     "attribute": "努力",
+     "path": "c/masuda_mirine/kaerimichihatoomawarishitakunaru/"
+    }
+   ],
+   "id": 149
+  },
+  {
+   "member": "増田三莉音",
+   "type": "感謝",
+   "name": "文豪の全集",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×180"
+    }
+   ],
+   "cards": [
+    {
+     "name": "増田三莉音",
+     "costume": "シンクロニシティ",
+     "attribute": "感謝",
+     "path": "c/masuda_mirine/synchronicity/"
+    },
+    {
+     "name": "増田三莉音",
+     "costume": "制服のマネキン",
+     "attribute": "感謝",
+     "path": "c/masuda_mirine/seihukunomanekin/"
+    }
+   ],
+   "id": 150
+  },
+  {
+   "member": "増田三莉音",
+   "type": "笑顔",
+   "name": "コーヒーゼリーパフェ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "歌唱力",
+     "label": "歌唱力",
+     "value": "+900"
+    }
+   ],
+   "cards": [
+    {
+     "name": "増田三莉音",
+     "costume": "タイムリミット片想い",
+     "attribute": "笑顔",
+     "path": "c/masuda_mirine/timelimitkataomoi/"
+    }
+   ],
+   "id": 151
+  },
+  {
+   "member": "松尾美佑",
+   "type": "努力",
+   "name": "チアセット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "リフレクト",
+     "label": "リフレクト",
+     "value": "+25%"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×370"
+    }
+   ],
+   "cards": [
+    {
+     "name": "松尾美佑",
+     "costume": "車道側",
+     "attribute": "努力",
+     "path": "c/matsuo_miyu/shadogawa/"
+    },
+    {
+     "name": "松尾美佑",
+     "costume": "錆びたコンパス",
+     "attribute": "努力",
+     "path": "c/matsuo_miyu/sabitacompass/"
+    }
+   ],
+   "id": 152
+  },
+  {
+   "member": "松尾美佑",
+   "type": "努力",
+   "name": "松尾美佑のスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "松尾美佑",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/matsuo_miyu/11thbasura4kisei/"
+    }
+   ],
+   "id": 153
+  },
+  {
+   "member": "松尾美佑",
+   "type": "努力",
+   "name": "松尾美佑のうちわ",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "松尾美佑",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "努力",
+     "path": "c/matsuo_miyu/manatsu2024white/"
+    }
+   ],
+   "id": 154
+  },
+  {
+   "member": "松尾美佑",
+   "type": "感謝",
+   "name": "キャンプ道具",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×170"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "松尾美佑",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "感謝",
+     "path": "c/matsuo_miyu/hitohayumewonidomiru/"
+    },
+    {
+     "name": "松尾美佑",
+     "costume": "落とし物",
+     "attribute": "感謝",
+     "path": "c/matsuo_miyu/otoshimono/"
+    }
+   ],
+   "id": 155
+  },
+  {
+   "member": "松尾美佑",
+   "type": "笑顔",
+   "name": "梨のタルト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "会心アピール",
+     "label": "会心アピール",
+     "value": "+45%"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×380"
+    }
+   ],
+   "cards": [
+    {
+     "name": "松尾美佑",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "笑顔",
+     "path": "c/matsuo_miyu/omoidegatomaranakunaru/"
+    },
+    {
+     "name": "松尾美佑",
+     "costume": "踏んでしまった",
+     "attribute": "笑顔",
+     "path": "c/matsuo_miyu/hundeshimatta/"
+    }
+   ],
+   "id": 156
+  },
+  {
+   "member": "森平麗心",
+   "type": "努力",
+   "name": "高級トロンボーン",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+800"
+    },
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×220"
+    }
+   ],
+   "cards": [
+    {
+     "name": "森平麗心",
+     "costume": "タイムリミット片想い",
+     "attribute": "努力",
+     "path": "c/morihira_urumi/timelimitkataomoi/"
+    }
+   ],
+   "id": 157
+  },
+  {
+   "member": "森平麗心",
+   "type": "感謝",
+   "name": "愛犬のぬいぐるみ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×240"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×280"
+    }
+   ],
+   "cards": [
+    {
+     "name": "森平麗心",
+     "costume": "帰り道は遠回りしたくなる",
+     "attribute": "感謝",
+     "path": "c/morihira_urumi/kaerimichihatoomawarishitakunaru/"
+    }
+   ],
+   "id": 158
+  },
+  {
+   "member": "森平麗心",
+   "type": "笑顔",
+   "name": "焼肉セット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "森平麗心",
+     "costume": "制服のマネキン",
+     "attribute": "笑顔",
+     "path": "c/morihira_urumi/seihukunomanekin/"
+    }
+   ],
+   "id": 159
+  },
+  {
+   "member": "矢久保美緒",
+   "type": "努力",
+   "name": "茶道具セット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×250"
+    },
+    {
+     "k": "会心回避",
+     "label": "会心回避",
+     "value": "+C.Rank×260"
+    }
+   ],
+   "cards": [
+    {
+     "name": "矢久保美緒",
+     "costume": "さざ波は戻らない",
+     "attribute": "努力",
+     "path": "c/yakubo_mio/sazanamihamodoranai/"
+    },
+    {
+     "name": "矢久保美緒",
+     "costume": "車道側",
+     "attribute": "努力",
+     "path": "c/yakubo_mio/shadogawa/"
+    }
+   ],
+   "id": 160
+  },
+  {
+   "member": "矢久保美緒",
+   "type": "感謝",
+   "name": "坂道グッズ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "矢久保美緒",
+     "costume": "落とし物",
+     "attribute": "感謝",
+     "path": "c/yakubo_mio/otoshimono/"
+    },
+    {
+     "name": "矢久保美緒",
+     "costume": "踏んでしまった",
+     "attribute": "感謝",
+     "path": "c/yakubo_mio/hundeshimatta/"
+    }
+   ],
+   "id": 161
+  },
+  {
+   "member": "矢久保美緒",
+   "type": "感謝",
+   "name": "矢久保美緒のスティックライト",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "矢久保美緒",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "感謝",
+     "path": "c/yakubo_mio/11thbasura4kisei/"
+    }
+   ],
+   "id": 162
+  },
+  {
+   "member": "矢久保美緒",
+   "type": "笑顔",
+   "name": "台湾スイーツセット",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "命中値",
+     "label": "命中値",
+     "value": "+C.Rank×320"
+    }
+   ],
+   "cards": [
+    {
+     "name": "矢久保美緒",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "笑顔",
+     "path": "c/yakubo_mio/omoidegatomaranakunaru/"
+    },
+    {
+     "name": "矢久保美緒",
+     "costume": "悪い成分",
+     "attribute": "笑顔",
+     "path": "c/yakubo_mio/waruiseibun/"
+    }
+   ],
+   "id": 163
+  },
+  {
+   "member": "矢久保美緒",
+   "type": "笑顔",
+   "name": "矢久保美緒のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×160"
+    }
+   ],
+   "cards": [
+    {
+     "name": "矢久保美緒",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/yakubo_mio/manatsu2024white/"
+    }
+   ],
+   "id": 164
+  },
+  {
+   "member": "矢田萌華",
+   "type": "努力",
+   "name": "盆踊りの衣装セット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,000"
+    }
+   ],
+   "cards": [
+    {
+     "name": "矢田萌華",
+     "costume": "歩道橋",
+     "attribute": "努力",
+     "path": "c/yada_moeka/hodokyo/"
+    }
+   ],
+   "id": 165
+  },
+  {
+   "member": "矢田萌華",
+   "type": "感謝",
+   "name": "ビュッフェ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×190"
+    }
+   ],
+   "cards": [
+    {
+     "name": "矢田萌華",
+     "costume": "タイムリミット片想い",
+     "attribute": "感謝",
+     "path": "c/yada_moeka/timelimitkataomoi/"
+    }
+   ],
+   "id": 166
+  },
+  {
+   "member": "矢田萌華",
+   "type": "笑顔",
+   "name": "チーズ料理",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×230"
+    },
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+800"
+    }
+   ],
+   "cards": [
+    {
+     "name": "矢田萌華",
+     "costume": "シンクロニシティ",
+     "attribute": "笑顔",
+     "path": "c/yada_moeka/synchronicity/"
+    }
+   ],
+   "id": 167
+  },
+  {
+   "member": "弓木奈於",
+   "type": "努力",
+   "name": "バスケットボール用具",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×200"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,050"
+    }
+   ],
+   "cards": [
+    {
+     "name": "弓木奈於",
+     "costume": "おひとりさま天国",
+     "attribute": "努力",
+     "path": "c/yumiki_nao/ohitorisamatengoku/"
+    },
+    {
+     "name": "弓木奈於",
+     "costume": "チャンスは平等",
+     "attribute": "努力",
+     "path": "c/yumiki_nao/chancehabyodo/"
+    }
+   ],
+   "id": 168
+  },
+  {
+   "member": "弓木奈於",
+   "type": "感謝",
+   "name": "縄跳び",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "リフレクト",
+     "label": "リフレクト",
+     "value": "+30%"
+    },
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+950"
+    }
+   ],
+   "cards": [
+    {
+     "name": "弓木奈於",
+     "costume": "チートデイ",
+     "attribute": "感謝",
+     "path": "c/yumiki_nao/cheatday/"
+    },
+    {
+     "name": "弓木奈於",
+     "costume": "人は夢を二度見るMV",
+     "attribute": "感謝",
+     "path": "c/yumiki_nao/hitohayumewonidomiru/"
+    }
+   ],
+   "id": 169
+  },
+  {
+   "member": "弓木奈於",
+   "type": "笑顔",
+   "name": "手作り炊き込みご飯",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "回避値",
+     "label": "回避値",
+     "value": "+C.Rank×260"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×250"
+    }
+   ],
+   "cards": [
+    {
+     "name": "弓木奈於",
+     "costume": "Monopoly",
+     "attribute": "笑顔",
+     "path": "c/yumiki_nao/monopoly/"
+    },
+    {
+     "name": "弓木奈於",
+     "costume": "ここにはないもの",
+     "attribute": "笑顔",
+     "path": "c/yumiki_nao/kokonihanaimono/"
+    },
+    {
+     "name": "弓木奈於",
+     "costume": "歩道橋",
+     "attribute": "笑顔",
+     "path": "c/yumiki_nao/hodokyo/"
+    }
+   ],
+   "id": 170
+  },
+  {
+   "member": "弓木奈於",
+   "type": "笑顔",
+   "name": "弓木奈於のスティックライト",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "SML",
+     "label": "スマイル(SML)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "弓木奈於",
+     "costume": "11thバスラ〜4期生ライブ〜",
+     "attribute": "笑顔",
+     "path": "c/yumiki_nao/11thbasura4kisei/"
+    }
+   ],
+   "id": 171
+  },
+  {
+   "member": "弓木奈於",
+   "type": "笑顔",
+   "name": "弓木奈於のうちわ",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "ディフェンス",
+     "label": "ディフェンス",
+     "value": "+C.Rank×160"
+    }
+   ],
+   "cards": [
+    {
+     "name": "弓木奈於",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "笑顔",
+     "path": "c/yumiki_nao/manatsu2024white/"
+    }
+   ],
+   "id": 172
+  },
+  {
+   "member": "吉田綾乃クリスティー",
+   "type": "努力",
+   "name": "卓球用具セット",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "演技力",
+     "label": "演技力",
+     "value": "+1,100"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×190"
+    }
+   ],
+   "cards": [
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "さざ波は戻らない",
+     "attribute": "努力",
+     "path": "c/yoshida_ayano_christie/sazanamihamodoranai/"
+    },
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "落とし物",
+     "attribute": "努力",
+     "path": "c/yoshida_ayano_christie/otoshimono/"
+    }
+   ],
+   "id": 173
+  },
+  {
+   "member": "吉田綾乃クリスティー",
+   "type": "努力",
+   "name": "吉田綾乃クリスティーのスティックライト",
+   "part": "ウエア",
+   "stats": [
+    {
+     "k": "EFO",
+     "label": "エフォート(EFO)",
+     "value": "+C.Rank×210"
+    },
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×200"
+    }
+   ],
+   "cards": [
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "11thバスラ〜3期生ライブ〜",
+     "attribute": "努力",
+     "path": "c/yoshida_ayano_christie/11thbasura3kisei/"
+    }
+   ],
+   "id": 174
+  },
+  {
+   "member": "吉田綾乃クリスティー",
+   "type": "感謝",
+   "name": "ヒーローフィギュア",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "表現力",
+     "label": "表現力",
+     "value": "+750"
+    },
+    {
+     "k": "会心アピール",
+     "label": "会心アピール",
+     "value": "+60%"
+    }
+   ],
+   "cards": [
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "17分間",
+     "attribute": "感謝",
+     "path": "c/yoshida_ayano_christie/17hunkan/"
+    },
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "チャンスは平等",
+     "attribute": "感謝",
+     "path": "c/yoshida_ayano_christie/chancehabyodo/"
+    }
+   ],
+   "id": 175
+  },
+  {
+   "member": "吉田綾乃クリスティー",
+   "type": "感謝",
+   "name": "吉田綾乃クリスティーのうちわ",
+   "part": "マイク",
+   "stats": [
+    {
+     "k": "THK",
+     "label": "サンクス(THK)",
+     "value": "+C.Rank×220"
+    },
+    {
+     "k": "回避値",
+     "label": "回避値",
+     "value": "+C.Rank×310"
+    }
+   ],
+   "cards": [
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "真夏の全国ツアー2024・白衣装",
+     "attribute": "感謝",
+     "path": "c/yoshida_ayano_christie/manatsu2024white/"
+    }
+   ],
+   "id": 176
+  },
+  {
+   "member": "吉田綾乃クリスティー",
+   "type": "笑顔",
+   "name": "高級焼き肉",
+   "part": "キーホルダー",
+   "stats": [
+    {
+     "k": "VIT",
+     "label": "バイタリティ(VIT)",
+     "value": "+C.Rank×260"
+    },
+    {
+     "k": "会心値",
+     "label": "会心値",
+     "value": "+C.Rank×250"
+    }
+   ],
+   "cards": [
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "交感神経優位",
+     "attribute": "笑顔",
+     "path": "c/yoshida_ayano_christie/kokanshinkeiyui/"
+    },
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "思い出が止まらなくなる",
+     "attribute": "笑顔",
+     "path": "c/yoshida_ayano_christie/omoidegatomaranakunaru/"
+    },
+    {
+     "name": "吉田綾乃クリスティー",
+     "costume": "悪い成分",
+     "attribute": "笑顔",
+     "path": "c/yoshida_ayano_christie/waruiseibun/"
+    }
+   ],
+   "id": 177
+  }
+ ],
+ "uncollected": [
+  {
+   "name": "五百城茉央",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "感謝",
+   "path": "c/ioki_mao/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "一ノ瀬美空",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "努力",
+   "path": "c/ichinose_miku/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "伊藤理々杏",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "感謝",
+   "path": "c/ito_riria/13thbasura_a/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "井上和",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "感謝",
+   "path": "c/inoue_nagi/13thbasura_a/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "岩本蓮加",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "感謝",
+   "path": "c/iwamoto_renka/13thbasura_a/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "遠藤さくら",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "感謝",
+   "path": "c/endo_sakura/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "小川彩",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "笑顔",
+   "path": "c/ogawa_aya/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "奥田いろは",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "感謝",
+   "path": "c/okuda_iroha/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "小津玲奈",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "努力",
+   "path": "c/ozu_reina/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "海邉朱莉",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "笑顔",
+   "path": "c/kaibe_akari/13thbasura_a/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "海邉朱莉",
+   "costume": "市営ダンスホール",
+   "attribute": "笑顔",
+   "path": "c/kaibe_akari/shieidancehall/",
+   "reason": "none"
+  },
+  {
+   "name": "賀喜遥香",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "努力",
+   "path": "c/kaki_haruka/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "掛橋沙耶香",
+   "costume": "君に叱られた",
+   "attribute": "笑顔",
+   "path": "c/kakehashi_sayaka/kiminishikarareta/",
+   "reason": "none"
+  },
+  {
+   "name": "金川紗耶",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "努力",
+   "path": "c/kanagawa_saya/13thbasura_a/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "川﨑桜",
+   "costume": "好きというのはロックだぜ!",
+   "attribute": "感謝",
+   "path": "c/kawasaki_sakura/sukitoiunoharockdaze/",
+   "reason": "none"
+  },
+  {
+   "name": "川端晃菜",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "感謝",
+   "path": "c/kawabata_hina/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "黒見明香",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "努力",
+   "path": "c/kuromi_haruka/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "阪口珠美",
+   "costume": "11thバスラ〜3期生ライブ〜",
+   "attribute": "感謝",
+   "path": "c/sakaguchi_tamami/11thbasura3kisei/",
+   "reason": "none"
+  },
+  {
+   "name": "阪口珠美",
+   "costume": "ここにはないもの",
+   "attribute": "努力",
+   "path": "c/sakaguchi_tamami/kokonihanaimono/",
+   "reason": "none"
+  },
+  {
+   "name": "阪口珠美",
+   "costume": "さざ波は戻らない",
+   "attribute": "笑顔",
+   "path": "c/sakaguchi_tamami/sazanamihamodoranai/",
+   "reason": "none"
+  },
+  {
+   "name": "佐藤楓",
+   "costume": "11thバスラ〜3期生ライブ〜",
+   "attribute": "感謝",
+   "path": "c/sato_kaede/11thbasura3kisei/",
+   "reason": "none"
+  },
+  {
+   "name": "佐藤楓",
+   "costume": "さざ波は戻らない",
+   "attribute": "努力",
+   "path": "c/sato_kaede/sazanamihamodoranai/",
+   "reason": "none"
+  },
+  {
+   "name": "佐藤楓",
+   "costume": "チャンスは平等",
+   "attribute": "努力",
+   "path": "c/sato_kaede/chancehabyodo/",
+   "reason": "none"
+  },
+  {
+   "name": "佐藤楓",
+   "costume": "思い出が止まらなくなる",
+   "attribute": "感謝",
+   "path": "c/sato_kaede/omoidegatomaranakunaru/",
+   "reason": "none"
+  },
+  {
+   "name": "佐藤楓",
+   "costume": "悪い成分",
+   "attribute": "笑顔",
+   "path": "c/sato_kaede/waruiseibun/",
+   "reason": "none"
+  },
+  {
+   "name": "佐藤楓",
+   "costume": "踏んでしまった",
+   "attribute": "感謝",
+   "path": "c/sato_kaede/hundeshimatta/",
+   "reason": "none"
+  },
+  {
+   "name": "柴田柚菜",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "笑顔",
+   "path": "c/shibata_yuna/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "菅原咲月",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "笑顔",
+   "path": "c/sugawara_satsuki/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "鈴木佑捺",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "感謝",
+   "path": "c/suzuki_yuna/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "清宮レイ",
+   "costume": "11thバスラ〜4期生ライブ〜",
+   "attribute": "感謝",
+   "path": "c/seimiya_rei/11thbasura4kisei/",
+   "reason": "none"
+  },
+  {
+   "name": "清宮レイ",
+   "costume": "アナスターシャ",
+   "attribute": "笑顔",
+   "path": "c/seimiya_rei/anastasia/",
+   "reason": "none"
+  },
+  {
+   "name": "清宮レイ",
+   "costume": "君の名は希望",
+   "attribute": "努力",
+   "path": "c/seimiya_rei/kiminonahakibo/",
+   "reason": "none"
+  },
+  {
+   "name": "瀬戸口心月",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "笑顔",
+   "path": "c/setoguchi_mitsuki/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "田村真佑",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "笑顔",
+   "path": "c/tamura_mayu/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "筒井あやめ",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "笑顔",
+   "path": "c/tsutsui_ayame/13thbasura_a/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "冨里奈央",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "努力",
+   "path": "c/tomisato_nao/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "中西アルノ",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "笑顔",
+   "path": "c/nakanishi_aruno/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "中村麗乃",
+   "costume": "11thバスラ〜3期生ライブ〜",
+   "attribute": "努力",
+   "path": "c/nakamura_reno/11thbasura3kisei/",
+   "reason": "none"
+  },
+  {
+   "name": "中村麗乃",
+   "costume": "おひとりさま天国",
+   "attribute": "努力",
+   "path": "c/nakamura_reno/ohitorisamatengoku/",
+   "reason": "none"
+  },
+  {
+   "name": "中村麗乃",
+   "costume": "チャンスは平等",
+   "attribute": "感謝",
+   "path": "c/nakamura_reno/chancehabyodo/",
+   "reason": "none"
+  },
+  {
+   "name": "中村麗乃",
+   "costume": "悪い成分",
+   "attribute": "感謝",
+   "path": "c/nakamura_reno/waruiseibun/",
+   "reason": "none"
+  },
+  {
+   "name": "中村麗乃",
+   "costume": "錆びたコンパス",
+   "attribute": "笑顔",
+   "path": "c/nakamura_reno/sabitacompass/",
+   "reason": "none"
+  },
+  {
+   "name": "長嶋凛桜",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "努力",
+   "path": "c/nagashima_rio/13thbasura_a/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "林瑠奈",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "感謝",
+   "path": "c/hayashi_runa/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "増田三莉音",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "努力",
+   "path": "c/masuda_mirine/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "向井葉月",
+   "costume": "11thバスラ〜3期生ライブ〜",
+   "attribute": "笑顔",
+   "path": "c/mukai_haduki/11thbasura3kisei/",
+   "reason": "none"
+  },
+  {
+   "name": "向井葉月",
+   "costume": "Monopoly",
+   "attribute": "笑顔",
+   "path": "c/mukai_haduki/monopoly/",
+   "reason": "none"
+  },
+  {
+   "name": "向井葉月",
+   "costume": "Under's Love",
+   "attribute": "努力",
+   "path": "c/mukai_haduki/underslove/",
+   "reason": "none"
+  },
+  {
+   "name": "向井葉月",
+   "costume": "さざ波は戻らない",
+   "attribute": "感謝",
+   "path": "c/mukai_haduki/sazanamihamodoranai/",
+   "reason": "none"
+  },
+  {
+   "name": "森平麗心",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "努力",
+   "path": "c/morihira_urumi/13thbasura_b/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "矢田萌華",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "感謝",
+   "path": "c/yada_moeka/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "山下美月",
+   "costume": "ここにはないもの",
+   "attribute": "笑顔",
+   "path": "c/yamashita_miduki/kokonihanaimono/",
+   "reason": "none"
+  },
+  {
+   "name": "山下美月",
+   "costume": "人は夢を二度見るMV",
+   "attribute": "努力",
+   "path": "c/yamashita_miduki/hitohayumewonidomiru/",
+   "reason": "none"
+  },
+  {
+   "name": "弓木奈於",
+   "costume": "13thバスラ (Blue)衣装",
+   "attribute": "感謝",
+   "path": "c/yumiki_nao/13thbasura_c/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "吉田綾乃クリスティー",
+   "costume": "13thバスラ (Red)衣装",
+   "attribute": "笑顔",
+   "path": "c/yoshida_ayano_christie/13thbasura_a/",
+   "reason": "overwritten"
+  },
+  {
+   "name": "与田祐希",
+   "costume": "11thバスラ〜3期生ライブ〜",
+   "attribute": "努力",
+   "path": "c/yoda_yuki/11thbasura3kisei/",
+   "reason": "none"
+  },
+  {
+   "name": "与田祐希",
+   "costume": "おひとりさま天国",
+   "attribute": "努力",
+   "path": "c/yoda_yuki/ohitorisamatengoku/",
+   "reason": "none"
+  },
+  {
+   "name": "与田祐希",
+   "costume": "チャンスは平等",
+   "attribute": "感謝",
+   "path": "c/yoda_yuki/chancehabyodo/",
+   "reason": "none"
+  },
+  {
+   "name": "与田祐希",
+   "costume": "好きというのはロックだぜ!",
+   "attribute": "笑顔",
+   "path": "c/yoda_yuki/sukitoiunoharockdaze/",
+   "reason": "none"
+  },
+  {
+   "name": "与田祐希",
+   "costume": "銭湯ラプソディー",
+   "attribute": "感謝",
+   "path": "c/yoda_yuki/sentorhapsody/",
+   "reason": "none"
+  }
+ ]
+}

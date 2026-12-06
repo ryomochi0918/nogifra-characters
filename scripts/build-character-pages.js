@@ -26,7 +26,37 @@ const ROOT = path.resolve(__dirname, "..");
 const SITE_URL = "https://ryomochi0918.github.io/nogifra-characters/";
 
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8");
-const indexHtml = read("index.html");
+
+// トップの一覧(id="stage")に、JS が無くても辿れるキャラのページへのリンクを書き込む。
+// カードは JS が描くので、そのままでは最初の HTML にキャラのページへのリンクが1本も無く、
+// 検索エンジンがトップから先へ進めない。JS が動くと js/index.js の renderCards が中身を置き換え、
+// JS が動く環境では css の `.js .static-index` で描画前から隠すので、利用者の見た目は変わらない。
+// index.html を書き換えるのはデプロイ(GitHub Actions)か --index を付けたときだけ
+// (ローカルで回したあと index.html に差分が残らないように。残ったら git checkout で戻す)。
+const STATIC_PLACEHOLDER = "<!-- カードはJSでcharacters.jsonから生成 -->";
+const STATIC_BLOCK_RE = /<!-- static-links:start -->[\s\S]*?<!-- static-links:end -->/;
+const WRITE_INDEX = process.env.GITHUB_ACTIONS === "true" || process.argv.includes("--index");
+// 前に書き込んだ一覧が残っていても、キャラ別ページには入れない
+const indexHtml = read("index.html").replace(STATIC_BLOCK_RE, STATIC_PLACEHOLDER);
+
+function staticLinksHtml(characters) {
+  const byMember = new Map();
+  characters.forEach((c) => {
+    const p = characterPath(c);
+    if (!p) return;
+    if (!byMember.has(c.name)) byMember.set(c.name, []);
+    byMember.get(c.name).push(`<a href="${escapeHtml(p)}">${escapeHtml(`${c.name}「${c.costume || c.title || ""}」`)}</a>`);
+  });
+  const items = [...byMember].map(([name, links]) => `<li><strong>${escapeHtml(name)}</strong> ${links.join(" ")}</li>`);
+  return [
+    "<!-- static-links:start -->",
+    '<nav class="static-index" aria-label="キャラクター一覧">',
+    `<h2>キャラクター一覧(${characters.length}件)</h2>`,
+    `<ul>\n${items.join("\n")}\n</ul>`,
+    "</nav>",
+    "<!-- static-links:end -->",
+  ].join("\n");
+}
 
 function truncate(text, max) {
   const flat = String(text || "").replace(/\s+/g, " ").trim();
@@ -87,7 +117,7 @@ function main() {
   const outDir = path.join(ROOT, "c");
   fs.rmSync(outDir, { recursive: true, force: true });
 
-  const findRelated = relatedFinder(characters);
+  const findRelated = relatedFinder(characters, JSON.parse(read("data/similar.json")));
   const seen = new Map();
   characters.forEach((c) => {
     const pagePath = characterPath(c);
@@ -102,7 +132,7 @@ function main() {
     fs.writeFileSync(file, pageHtml(c, pagePath, findRelated(c)));
   });
 
-  const urls = [SITE_URL, ...[...seen.keys()].map((p) => SITE_URL + p)];
+  const urls = [SITE_URL, SITE_URL + "coords.html", ...[...seen.keys()].map((p) => SITE_URL + p)];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
@@ -110,7 +140,15 @@ ${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}
 `;
   fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemap);
 
-  console.log(`キャラ別ページ ${seen.size}件と sitemap.xml を生成しました`);
+  if (WRITE_INDEX) {
+    const top = replaceOnce(indexHtml, new RegExp(STATIC_PLACEHOLDER), staticLinksHtml(characters), "一覧の置き場所");
+    fs.writeFileSync(path.join(ROOT, "index.html"), top);
+  }
+
+  console.log(
+    `キャラ別ページ ${seen.size}件と sitemap.xml を生成しました` +
+      (WRITE_INDEX ? "。index.html の一覧にキャラのページへのリンクを書き込みました" : ""),
+  );
 }
 
 main();

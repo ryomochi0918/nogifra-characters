@@ -209,76 +209,27 @@ function extractGrants(c) {
   return grants;
 }
 
-// 詳細画面の下に出す関連キャラ。
-// 効果が似ているかは、かける状態(相手にかけるか自身・味方にかけるかも区別)と OTHER_EFFECTS の重なりで測る。
-// 持っているキャラが少ない効果ほど重く数える(重み付きのジャカード係数)
-const RELATED_MAX = 5;
-const RELATED_MIN = 0.2; // これ未満は似ているとみなさない
-
-function effectKeys(c) {
-  const keys = new Map(); // 区別用のキー → 表示名
-  extractGrants(c).forEach((g, name) => {
-    if (g.rival) keys.set("rival:" + name, name);
-    if (g.ally) keys.set("ally:" + name, name);
-  });
-  const text = skillText(c);
-  OTHER_EFFECTS.forEach(([label, re]) => {
-    if (re.test(text)) keys.set("other:" + label, label);
-  });
-  return keys;
-}
-
 function skillText(c) {
   return (c.skills || []).map((s) => s.text || "").join("\n");
 }
 
-// 全キャラの一覧から、キャラ → 関連キャラ を返す関数を作る
-function relatedFinder(list) {
-  const keysOf = new Map(list.map((c) => [c, effectKeys(c)]));
-  const count = new Map();
-  keysOf.forEach((keys) => keys.forEach((_, k) => count.set(k, (count.get(k) || 0) + 1)));
-  const weight = (k) => Math.log(list.length / count.get(k));
+// 詳細画面の下に出す関連キャラ。全キャラの一覧から、キャラ → 関連キャラ を返す関数を作る。
+// 効果が似ているキャラは data/similar.json(スキルの文面から前もって計算したもの)に書いてある順に出す。
+// data/similar.json: { labels: 見出しの一覧, cards: { "メンバー/衣装": [["メンバー/衣装", [共通する所の見出しの番号]]] } }
+function relatedFinder(list, similarData) {
+  const { labels = [], cards = {} } = similarData || {};
+  const idOf = (c) => (characterPath(c) || "").slice(2, -1); // "c/メンバー/衣装/" の中身
+  const byId = new Map(list.map((c) => [idOf(c), c]));
 
   return (c) => {
-    const mine = keysOf.get(c);
     const member = list
       .filter((x) => x !== c && x.name === c.name && characterPath(x))
       .sort((a, b) =>
         (a.costumeReading || a.costume || "").localeCompare(b.costumeReading || b.costume || "", "ja"),
       );
-
-    const scored = [];
-    list.forEach((x) => {
-      if (x.name === c.name || !characterPath(x)) return;
-      const keys = keysOf.get(x);
-      let shared = 0;
-      let total = 0;
-      const common = [];
-      mine.forEach((label, k) => {
-        total += weight(k);
-        if (!keys.has(k)) return;
-        shared += weight(k);
-        common.push([k, label]);
-      });
-      keys.forEach((_, k) => {
-        if (!mine.has(k)) total += weight(k);
-      });
-      // HP回復や解除だけが重なっているものは、似ているとみなさない
-      if (!common.some(([k]) => !k.startsWith("other:"))) return;
-      const score = total > 0 ? shared / total : 0;
-      if (score >= RELATED_MIN) scored.push({ chara: x, score, common: [...new Set(common.map(([, l]) => l))] });
-    });
-    scored.sort((a, b) => b.score - a.score);
-    // スキルの文面が同じもの(11thバスラなど)は1枚だけ出す
-    const seen = new Set();
-    const similar = scored
-      .filter(({ chara }) => {
-        const text = skillText(chara);
-        if (seen.has(text)) return false;
-        seen.add(text);
-        return true;
-      })
-      .slice(0, RELATED_MAX);
+    const similar = (cards[idOf(c)] || [])
+      .map(([id, common]) => ({ chara: byId.get(id), common: common.map((n) => labels[n]) }))
+      .filter(({ chara }) => chara);
     return { member, similar };
   };
 }
@@ -297,7 +248,7 @@ function relatedHtml({ member, similar }) {
     html += `<h3>効果が似ているキャラ</h3><ul class="related-similar">${similar
       .map(
         ({ chara, common }) =>
-          `<li><a class="related-link" data-related="similar" href="${escapeHtml(characterPath(chara))}"><span class="related-name">${escapeHtml(chara.name)}「${escapeHtml(chara.costume || chara.title || "")}」</span><span class="related-common">共通: ${escapeHtml(common.join("・"))}</span></a></li>`,
+          `<li><a class="related-link" data-related="similar" href="${escapeHtml(characterPath(chara))}"><span class="related-name">${escapeHtml(chara.name)}「${escapeHtml(chara.costume || chara.title || "")}」</span><span class="related-common">共通: ${escapeHtml(common.join(" / "))}</span></a></li>`,
       )
       .join("")}</ul>`;
   }
