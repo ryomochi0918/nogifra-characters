@@ -1,0 +1,25 @@
+flowchart TD
+    classDef startend fill:#FFD93D,stroke:#333,stroke-width:2px,color:#1a1220;
+    classDef cond fill:#FF6B6B,stroke:#333,stroke-width:2px,color:#ffffff;
+    classDef effect fill:#6EC6E8,stroke:#333,stroke-width:2px,color:#1a1220;
+    classDef action fill:#7ED957,stroke:#333,stroke-width:2px,color:#1a1220;
+
+    start(("開始")):::startend --> c2{"②:①のアピール対象の<br/>残りHP割合が50%未満か<br/>(①の各アピール前)"}:::cond
+    c2 -->|"Yes"| e2["①のアピール倍率と<br/>固定値倍率が2倍になる"]:::effect
+    c2 -->|"No"| c3{"③:自身のエフォートが①の<br/>アピール対象のエフォート以上か<br/>(①の各アピール前)"}:::cond
+    e2 --> c3
+    c3 -->|"Yes"| e3["①のアピール対象のバフ・アゲ効果を<br/>1つ解除する"]:::effect
+    c3 -->|"No"| a1["①実行:ライバルに6回、<br/>自身のエフォートの4倍を<br/>固定値として上乗せした520%の<br/>アピールを行う"]:::action
+    e3 --> a1
+    a1 --> lc1{"①のアピール<br/>6回すべて完了?"}:::cond
+    lc1 -->|"Yes"| c4{"④:①のアピールでライバルが<br/>リタイアしなかったか"}:::cond
+    lc1 -->|"No、次の回へ"| c2
+    c4 -->|"Yes"| a4["④実行:残りHP割合が最も<br/>低いライバルに2回、①で<br/>行った合計アピールの50%分の<br/>アピールを行う(ディフェンス、<br/>フィジカルを無視する)"]:::action
+    c4 -->|"No"| c5{"⑤:自身が「奏響」状態ではないか"}:::cond
+    a4 --> c5
+    c5 -->|"Yes"| c6{"⑥:自身が「残響」状態ではないか"}:::cond
+    c5 -->|"No"| finish(("終了")):::startend
+    c6 -->|"Yes"| e6["⑤による「奏響」状態の<br/>リフレクト倍率が2倍になる"]:::effect
+    c6 -->|"No"| e5["自身を3ターンの間「奏響」<br/>状態にする"]:::effect
+    e6 --> e5
+    e5 --> finish
