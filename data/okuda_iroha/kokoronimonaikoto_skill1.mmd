@@ -13,4 +13,4 @@ flowchart TD
     lc2 -->|"Yes"| c4{"④:自身の「円陣」状態のターン数が<br/>5ターン以上か"}:::cond
     lc2 -->|"No、次の回へ"| c3
     c4 -->|"Yes(再実行は最大1回まで)"| c3
-    c4 -->|"No"| finish(("終了")):::startend
+    c4 -->|"No(上限に達したときも)"| finish(("終了")):::startend

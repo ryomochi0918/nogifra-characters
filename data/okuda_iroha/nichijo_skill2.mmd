@@ -11,4 +11,4 @@ flowchart TD
     lc2 -->|"Yes"| c4{"④:ライブ中に自身のスキル2<br/>「いろはーと」が2回以上発動したか"}:::cond
     lc2 -->|"No、次の対象へ"| e3
     c4 -->|"Yes(再実行は最大1回まで)"| e3
-    c4 -->|"No"| finish(("終了")):::startend
+    c4 -->|"No(上限に達したときも)"| finish(("終了")):::startend

@@ -13,4 +13,4 @@ flowchart TD
     lc1 -->|"Yes"| c4{"④:①のアピールでライバルが<br/>リタイアしたか"}:::cond
     lc1 -->|"No、次の回へ"| a1
     c4 -->|"Yes(再実行は最大1回まで)"| a1
-    c4 -->|"No"| finish(("終了")):::startend
+    c4 -->|"No(上限に達したときも)"| finish(("終了")):::startend

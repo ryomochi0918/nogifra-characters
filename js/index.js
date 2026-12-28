@@ -703,7 +703,7 @@
         });
         compareTrayCount.textContent =
           compareSelected.size === 0
-            ? `比較するキャラを2〜${MAX_COMPARE}体タップ`
+            ? `比較するカードを2〜${MAX_COMPARE}枚タップ`
             : `選択中 ${compareSelected.size}/${MAX_COMPARE} ${compareList.hidden ? "▲" : "▼"}`;
         compareTrayCount.disabled = compareSelected.size === 0 && compareList.hidden;
         compareGo.disabled = compareSelected.size < 2;
@@ -712,7 +712,7 @@
       }
 
       // 選択中キャラの一覧(画面下のバーから開く)。
-      // 検索で一覧に出ていないキャラも、ここから1体ずつ解除できる。
+      // 検索で一覧に出ていないキャラも、ここから1枚ずつ解除できる。
       // 開いている間は解除したキャラも薄く残して「戻す」を押せるようにし、閉じたときに消す
       let compareListKeys = [];
 

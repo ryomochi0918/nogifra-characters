@@ -25,4 +25,4 @@ flowchart TD
     lc3 -->|"Yes"| c6
     lc3 -->|"No、次の対象へ"| c4_2
     c6 -->|"Yes(再実行は最大1回まで)"| c4
-    c6 -->|"No"| finish(("終了")):::startend
+    c6 -->|"No(上限に達したときも)"| finish(("終了")):::startend

@@ -16,4 +16,4 @@ flowchart TD
     lc1 -->|"Yes"| c4{"④:味方チームのフロント人数が<br/>ライバルチームのフロント人数以上か"}:::cond
     lc1 -->|"No、次の回へ"| c2
     c4 -->|"Yes(再実行は最大1回まで)"| c2
-    c4 -->|"No"| finish(("終了")):::startend
+    c4 -->|"No(上限に達したときも)"| finish(("終了")):::startend

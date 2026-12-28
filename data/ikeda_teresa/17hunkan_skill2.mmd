@@ -16,4 +16,4 @@ flowchart TD
     lc3 -->|"Yes"| c5{"⑤:③のアピールで「空腹」状態の<br/>ライバルに2回以上アピールを行ったか"}:::cond
     lc3 -->|"No、次の回へ"| c4
     c5 -->|"Yes(再実行は最大1回まで)"| c4
-    c5 -->|"No"| finish(("終了")):::startend
+    c5 -->|"No(上限に達したときも)"| finish(("終了")):::startend
